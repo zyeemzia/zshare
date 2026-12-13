@@ -1,0 +1,352 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ZShare · Share your PC screen and files with TV, phone and PC, no internet · ZyeemZia</title>
+<meta name="description" content="ZShare is a free Windows app by ZyeemZia: turn your PC into a Wi-Fi hotspot and share the screen, files and clipboard with an Android TV, phones and other PCs, with no internet, no account and end-to-end encryption between PCs.">
+<meta name="theme-color" content="#0a0e28">
+<link rel="canonical" href="https://zshare.zyeemzia.com/">
+<link rel="icon" href="/favicon.ico" sizes="any">
+<link rel="icon" type="image/png" sizes="32x32" href="/img/icon-32.png">
+<link rel="apple-touch-icon" href="/img/icon-192.png">
+<link rel="manifest" href="/manifest.webmanifest">
+<meta property="og:type" content="website">
+<meta property="og:title" content="ZShare · Phone • TV • PC sharing, no internet">
+<meta property="og:description" content="One click turns your Windows PC into a private Wi-Fi. Cast to the TV, send files both ways with your phone, and see or control another PC. Free, by ZyeemZia.">
+<meta property="og:url" content="https://zshare.zyeemzia.com/">
+<meta property="og:image" content="https://zshare.zyeemzia.com/img/icon-512.png">
+<meta name="twitter:card" content="summary">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"SoftwareApplication","name":"ZShare","operatingSystem":"Windows 10, Windows 11","applicationCategory":"UtilitiesApplication","softwareVersion":"1.9.0","fileSize":"0.9 MB","downloadUrl":"https://zshare.zyeemzia.com/download/ZShare-Setup.exe","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"author":{"@type":"Person","name":"Zyeem Bin Zia","url":"https://zyeem.zyeemzia.com"},"publisher":{"@type":"Organization","name":"ZyeemZia","url":"https://zyeemzia.com"},"image":"https://zshare.zyeemzia.com/img/icon-512.png"}
+</script>
+<style>
+:root{--bg:#070a1f;--bg2:#0d1333;--card:#121a42;--line:rgba(214,170,72,.22);--text:#eef1ff;--sub:#a3abd6;--gold:#d6aa48;--gold2:#f0cf7a;--cyan:#40dcff;--green:#22c55e;--r:20px;--shadow:0 20px 60px rgba(0,0,0,.45)}
+html[data-theme=light]{--bg:#f6f3ea;--bg2:#ffffff;--card:#ffffff;--line:rgba(160,120,30,.25);--text:#141a3a;--sub:#5a6188;--gold:#a87b1c;--gold2:#c4952e;--cyan:#0b8fb8;--green:#16a34a;--shadow:0 16px 40px rgba(20,26,58,.12)}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--text);font:17px/1.65 "Segoe UI",system-ui,-apple-system,Roboto,sans-serif;transition:background .3s,color .3s;overflow-x:hidden}
+a{color:var(--cyan);text-decoration:none}a:hover{text-decoration:underline}
+.wrap{max-width:1140px;margin:0 auto;padding:0 22px}
+/* header */
+header{position:sticky;top:0;z-index:50;backdrop-filter:saturate(160%) blur(14px);background:color-mix(in srgb,var(--bg) 78%,transparent);border-bottom:1px solid var(--line)}
+header .wrap{display:flex;align-items:center;gap:18px;height:66px}
+.brand{display:flex;align-items:center;gap:10px;color:var(--text);font-weight:800;font-size:20px;letter-spacing:.3px}.brand:hover{text-decoration:none}
+.brand img{width:36px;height:36px}.brand b{color:var(--gold2)}
+nav.top{margin-left:auto;display:flex;gap:4px;align-items:center}
+nav.top a{color:var(--sub);padding:8px 12px;border-radius:999px;font-size:15px}nav.top a:hover{color:var(--text);background:var(--card);text-decoration:none}
+.tbtn{border:1px solid var(--line);background:var(--card);color:var(--text);width:40px;height:40px;border-radius:50%;cursor:pointer;font-size:18px}
+.dl-mini{background:linear-gradient(135deg,var(--gold2),var(--gold));color:#141a3a!important;font-weight:700}
+@media(max-width:820px){nav.top a.hide{display:none}}
+/* hero */
+.hero{position:relative;padding:84px 0 70px;overflow:hidden}
+.hero:before{content:"";position:absolute;inset:-30% -10% auto;height:120%;background:radial-gradient(600px 380px at 20% 30%,rgba(214,170,72,.22),transparent 70%),radial-gradient(520px 360px at 85% 20%,rgba(64,220,255,.16),transparent 70%);pointer-events:none}
+.hero .wrap{position:relative;display:grid;grid-template-columns:1.05fr .95fr;gap:54px;align-items:center}
+@media(max-width:920px){.hero .wrap{grid-template-columns:1fr}.shot-stack{max-width:520px;margin:auto}}
+.eyebrow{display:inline-flex;gap:8px;align-items:center;font-size:13px;letter-spacing:2px;text-transform:uppercase;color:var(--gold2);border:1px solid var(--line);padding:6px 14px;border-radius:999px;background:var(--card)}
+h1{font-size:clamp(34px,4.6vw,54px);line-height:1.05;margin:18px 0 16px;letter-spacing:-1px}
+h1 .g{background:linear-gradient(90deg,var(--gold2),var(--cyan));-webkit-background-clip:text;background-clip:text;color:transparent}
+.lead{font-size:19px;color:var(--sub);max-width:36em}
+.cta{display:flex;flex-wrap:wrap;gap:12px;margin:28px 0 12px}
+.btn{display:inline-flex;align-items:center;gap:10px;padding:15px 24px;border-radius:16px;font-weight:700;border:1px solid var(--line);color:var(--text);background:var(--card);transition:transform .15s,box-shadow .15s}
+.btn:hover{text-decoration:none;transform:translateY(-2px);box-shadow:var(--shadow)}
+.btn.main{background:linear-gradient(135deg,var(--gold2),var(--gold));color:#141a3a;border:0;font-size:18px;box-shadow:0 10px 30px rgba(214,170,72,.35)}
+.btn svg{width:22px;height:22px}
+.tiny{font-size:14px;color:var(--sub)}
+.tiny code{font-size:12px;word-break:break-all;color:var(--text);opacity:.8}
+.pills{display:flex;flex-wrap:wrap;gap:8px;margin-top:22px}
+.pill{font-size:13.5px;padding:6px 12px;border-radius:999px;background:var(--card);border:1px solid var(--line);color:var(--sub)}
+.shot-stack{position:relative}
+.shot-stack img{width:100%;border-radius:18px;box-shadow:var(--shadow);border:1px solid var(--line);display:block}
+.shot-stack .float{position:absolute;width:58%;right:-6%;bottom:-8%;border-radius:14px;animation:bob 6s ease-in-out infinite}
+@keyframes bob{50%{transform:translateY(-10px)}}
+@media(prefers-reduced-motion:reduce){.shot-stack .float{animation:none}*{scroll-behavior:auto}}
+/* sections */
+section{padding:76px 0}section.alt{background:var(--bg2);border-block:1px solid var(--line)}
+.sec-h{text-align:center;max-width:760px;margin:0 auto 42px}
+.sec-h h2{font-size:clamp(28px,3.6vw,40px);margin:10px 0 10px;letter-spacing:-.5px}
+.sec-h p{color:var(--sub);margin:0}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:18px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:24px;transition:transform .2s,border-color .2s}
+.card:hover{transform:translateY(-3px);border-color:var(--gold)}
+.card .ic{width:46px;height:46px;border-radius:14px;display:grid;place-items:center;font-size:24px;background:color-mix(in srgb,var(--c,var(--gold)) 18%,transparent);margin-bottom:12px}
+.card h3{margin:0 0 6px;font-size:19px}.card p{margin:0;color:var(--sub);font-size:15.5px}
+.card .new{font-size:11px;letter-spacing:1.5px;text-transform:uppercase;color:#141a3a;background:var(--gold2);padding:2px 8px;border-radius:999px;margin-left:6px;vertical-align:2px}
+/* steps */
+.steps{counter-reset:s;display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:18px}
+.step{position:relative;padding:26px 24px 24px 24px;border-radius:var(--r);background:var(--card);border:1px solid var(--line)}
+.step:before{counter-increment:s;content:counter(s);position:absolute;top:-16px;left:22px;width:34px;height:34px;border-radius:50%;display:grid;place-items:center;font-weight:800;background:linear-gradient(135deg,var(--gold2),var(--gold));color:#141a3a}
+.step h3{margin:6px 0 6px}.step p{margin:0;color:var(--sub);font-size:15.5px}
+/* tabs for use cases */
+.tabs{display:flex;justify-content:center;gap:8px;flex-wrap:wrap;margin-bottom:24px}
+.tab{border:1px solid var(--line);background:var(--card);color:var(--sub);padding:10px 18px;border-radius:999px;cursor:pointer;font:inherit;font-weight:600}
+.tab[aria-selected=true]{background:linear-gradient(135deg,var(--gold2),var(--gold));color:#141a3a;border-color:transparent}
+.panel{display:none;grid-template-columns:1fr 1fr;gap:34px;align-items:center}.panel.on{display:grid}
+@media(max-width:820px){.panel.on{grid-template-columns:1fr}}
+.panel ol{margin:0;padding-left:22px;color:var(--sub)}.panel li{margin:8px 0}.panel li b{color:var(--text)}
+.panel img{width:100%;border-radius:16px;border:1px solid var(--line);box-shadow:var(--shadow)}
+/* gallery */
+.gallery{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:18px}
+.gallery figure{margin:0;background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:12px;cursor:zoom-in}
+.gallery img{width:100%;border-radius:12px;display:block;aspect-ratio:4/3.2;object-fit:cover;object-position:top}
+.gallery figcaption{font-size:14px;color:var(--sub);padding:10px 4px 2px}
+dialog{border:0;padding:0;background:transparent;max-width:94vw}dialog::backdrop{background:rgba(0,0,0,.75)}
+dialog img{max-width:94vw;max-height:88vh;border-radius:14px}
+/* security */
+.sec-list{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:14px;list-style:none;padding:0;margin:0}
+.sec-list li{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:16px 18px 16px 52px;position:relative;color:var(--sub);font-size:15.5px}
+.sec-list li:before{content:"🔒";position:absolute;left:18px;top:15px}
+.sec-list b{color:var(--text)}
+/* download */
+.dl{display:grid;grid-template-columns:1.2fr .8fr;gap:22px}
+@media(max-width:820px){.dl{grid-template-columns:1fr}}
+.dl .card{padding:30px}
+table.spec{width:100%;border-collapse:collapse;font-size:15.5px}
+table.spec td{padding:9px 0;border-bottom:1px dashed var(--line);vertical-align:top}table.spec td:first-child{color:var(--sub);width:42%}
+.copy{border:1px solid var(--line);background:transparent;color:var(--cyan);border-radius:8px;padding:2px 8px;cursor:pointer;font-size:12px;margin-left:6px}
+.changes{margin:0;padding-left:20px;color:var(--sub)}.changes li{margin:6px 0}
+/* faq */
+details{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:16px 20px;margin:10px 0}
+summary{cursor:pointer;font-weight:700;list-style:none}summary::-webkit-details-marker{display:none}
+summary:after{content:"+";float:right;color:var(--gold2);font-size:22px;line-height:1}details[open] summary:after{content:"–"}
+details p{color:var(--sub);margin:10px 0 0}
+/* footer */
+footer{padding:48px 0 34px;border-top:1px solid var(--line);color:var(--sub);font-size:14.5px}
+.fgrid{display:grid;grid-template-columns:1.3fr 1fr 1fr 1fr;gap:26px}
+@media(max-width:820px){.fgrid{grid-template-columns:1fr 1fr}}
+footer h4{color:var(--gold2);margin:0 0 10px;font-size:13px;letter-spacing:2px;text-transform:uppercase}
+footer ul{list-style:none;margin:0;padding:0}footer li{margin:6px 0}footer a{color:var(--sub)}footer a:hover{color:var(--text)}
+.legal{margin-top:30px;text-align:center;font-size:13px}
+.reveal{opacity:0;transform:translateY(18px);transition:opacity .6s,transform .6s}.reveal.in{opacity:1;transform:none}
+@media(prefers-reduced-motion:reduce){.reveal{opacity:1;transform:none}}
+.os-note{display:none;margin-top:10px;padding:10px 14px;border-radius:12px;background:var(--card);border:1px solid var(--line);font-size:14.5px;color:var(--sub)}
+</style>
+<script>(function(){var t=localStorage.getItem('zs-theme');if(!t)t=matchMedia('(prefers-color-scheme: light)').matches?'light':'dark';document.documentElement.dataset.theme=t})()</script>
+</head>
+<body>
+<header>
+  <div class="wrap">
+    <a class="brand" href="/"><img src="/img/icon-192.png" alt="" width="36" height="36"><span>Z<b>Share</b></span></a>
+    <nav class="top" aria-label="Sections">
+      <a class="hide" href="#features">Features</a>
+      <a class="hide" href="#how">How it works</a>
+      <a class="hide" href="#security">Security</a>
+      <a class="hide" href="#faq">FAQ</a>
+      <a class="dl-mini btn" href="#download" style="padding:8px 16px">Download</a>
+      <button class="tbtn" id="theme" aria-label="Switch light or dark theme" title="Light / dark">◐</button>
+    </nav>
+  </div>
+</header>
+
+<main>
+<section class="hero">
+  <div class="wrap">
+    <div>
+      <span class="eyebrow">✦ Free for Windows · by ZyeemZia</span>
+      <h1>Your PC, your TV, your phone.<br><span class="g">Connected. No internet.</span></h1>
+      <p class="lead">ZShare turns your Windows PC into its own private Wi-Fi with one click. Cast the screen to an Android TV, send files both ways with your phone, and watch or control another PC: encrypted, with no router, no cables and no account.</p>
+      <div class="cta">
+        <a class="btn main" id="dlBtn" href="/download/ZShare-Setup.exe" download>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12m0 0l-5-5m5 5l5-5M4 19h16"/></svg>
+          Download for Windows</a>
+        <a class="btn" href="#how">See how it works</a>
+      </div>
+      <p class="tiny">Version 1.9.0 · 0.9 MB · Windows 10 / 11 · one-file setup, no admin needed to install</p>
+      <p class="os-note" id="osNote">You're on a phone or Mac: ZShare installs on a Windows PC. Your phone doesn't need an app; it just scans ZShare's QR code.</p>
+      <div class="pills">
+        <span class="pill">📺 Android TV</span><span class="pill">📱 Any phone</span><span class="pill">🖥 PC ↔ PC</span><span class="pill">🔒 Encrypted</span><span class="pill">🌙 Light &amp; dark</span>
+      </div>
+    </div>
+    <div class="shot-stack reveal">
+      <img src="/img/app.png" alt="The ZShare window: a big Start Hotspot button, Cast to TV, Mirror/Extend, PC to PC and Phone & QR buttons" width="560" height="760">
+      <img class="float" src="/img/settings.png" alt="ZShare settings with the smart port option" width="536" height="439" loading="lazy">
+    </div>
+  </div>
+</section>
+
+<section id="features" class="alt">
+  <div class="wrap">
+    <div class="sec-h reveal"><span class="eyebrow">Everything in one window</span><h2>Built for the room you're in</h2><p>Phone, TV and PC on the same Wi-Fi your PC makes. Nothing goes out to the internet.</p></div>
+    <div class="grid">
+      <div class="card reveal" style="--c:#22c55e"><div class="ic">📶</div><h3>One-click hotspot</h3><p>Your PC makes its own Wi-Fi with a strong password. Scan the Wi-Fi QR code to join; the hotspot even repairs a hidden adapter by itself.</p></div>
+      <div class="card reveal" style="--c:#40dcff"><div class="ic">📺</div><h3>Cast to TV</h3><p>Mirror or extend your screen to any Miracast Android TV. Pick which monitor to share when you have more than one.</p></div>
+      <div class="card reveal" style="--c:#d6aa48"><div class="ic">📱</div><h3>Phone ↔ PC files</h3><p>Scan a QR code and your phone opens ZShare in its browser: download from the PC, upload to it, and swap clipboard text. No app to install.</p></div>
+      <div class="card reveal" style="--c:#a78bfa"><div class="ic">🖥</div><h3>PC to PC screen &amp; control</h3><p>Watch another PC live, go full screen, take snapshots, and with its owner's OK use its mouse and keyboard.</p></div>
+      <div class="card reveal" style="--c:#f97316"><div class="ic">⇄</div><h3>PC to PC transfer</h3><p>Send files and folders with live speed and time left. The other PC accepts once, or trusts you for next time. Cancelled sends leave nothing half-written.</p></div>
+      <div class="card reveal" style="--c:#38bdf8"><div class="ic">🖱</div><h3>Right-click → Send with ZShare</h3><p>Send any file from Explorer, or press <b>Ctrl + Alt + Z</b> anywhere to open ZShare.</p></div>
+      <div class="card reveal" style="--c:#eab308"><div class="ic">⚙</div><h3>Smart port <span class="new">New</span></h3><p>If another program holds ZShare's port, ZShare names it and moves to a free one, then keeps that port so saved links keep working. Or pick your own port.</p></div>
+      <div class="card reveal" style="--c:#22c55e"><div class="ic">⏻</div><h3>Hotspot auto-off <span class="new">New</span></h3><p>Forgot the hotspot on? ZShare turns it off after 10–60 minutes with nobody connected. Saves battery, keeps the PC private.</p></div>
+      <div class="card reveal" style="--c:#40dcff"><div class="ic">⏲</div><h3>Activity history <span class="new">New</span></h3><p>See every file and clipboard sent or received, and double-click to show a received file in its folder.</p></div>
+      <div class="card reveal" style="--c:#d6aa48"><div class="ic">🌗</div><h3>Light &amp; dark</h3><p>Follows Windows, or choose yourself. Even the icon changes with the theme.</p></div>
+      <div class="card reveal" style="--c:#a78bfa"><div class="ic">🚀</div><h3>Starts with Windows</h3><p>Optional: start quietly in the tray at sign-in and turn the hotspot on by itself.</p></div>
+      <div class="card reveal" style="--c:#f97316"><div class="ic">☕</div><h3>Keep awake</h3><p>While the hotspot is on, the PC won't sleep in the middle of a movie.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="how">
+  <div class="wrap">
+    <div class="sec-h reveal"><span class="eyebrow">Three steps</span><h2>From download to big screen in a minute</h2></div>
+    <div class="steps">
+      <div class="step reveal"><h3>Install</h3><p>Run <b>ZShare-Setup.exe</b>. It installs for your user, adds a Start menu and desktop shortcut, and the right-click menu. Running a newer setup later updates it; the same one repairs it.</p></div>
+      <div class="step reveal"><h3>Start the hotspot</h3><p>Open ZShare and click <b>Start hotspot</b>. Join the Wi-Fi it shows on your TV or phone, or scan the Wi-Fi QR code.</p></div>
+      <div class="step reveal"><h3>Share</h3><p>Click <b>Cast to TV</b>, scan the <b>Phone &amp; QR</b> codes, or open <b>PC to PC</b>. That's it.</p></div>
+    </div>
+
+    <div style="height:56px"></div>
+    <div class="tabs" role="tablist">
+      <button class="tab" role="tab" aria-selected="true" data-p="p-tv">📺 TV</button>
+      <button class="tab" role="tab" aria-selected="false" data-p="p-phone">📱 Phone</button>
+      <button class="tab" role="tab" aria-selected="false" data-p="p-pc">🖥 Another PC</button>
+    </div>
+    <div class="panel on" id="p-tv" role="tabpanel">
+      <ol>
+        <li><b>Start hotspot</b> in ZShare, then on the TV open <b>Settings → Network → Wi-Fi</b> and join it. "No internet" on the TV is normal.</li>
+        <li>On the TV open <b>Screen Share / Miracast</b> (or a receiver app such as AirScreen).</li>
+        <li>Click <b>▶ Cast to TV</b> and pick the TV. Use <b>Mirror / Extend</b> to make the TV a second screen.</li>
+        <li>Movies and photos: click <b>Start file share</b> and open the address shown in the TV's browser.</li>
+      </ol>
+      <img src="/img/app.png" alt="ZShare main window" loading="lazy" width="560" height="760">
+    </div>
+    <div class="panel" id="p-phone" role="tabpanel">
+      <ol>
+        <li>Click <b>Phone &amp; QR</b>. Scan the first code to join the Wi-Fi.</li>
+        <li>Scan the second code: your phone opens ZShare's file page in the browser, already unlocked with the PIN.</li>
+        <li>Download what's in the shared folder, <b>upload</b> photos and videos to the PC, or send text to the PC clipboard.</li>
+        <li>The third code shows the PC screen live on the phone.</li>
+      </ol>
+      <img src="/img/activity.png" alt="ZShare activity list showing files received from a phone" loading="lazy" width="576" height="459">
+    </div>
+    <div class="panel" id="p-pc" role="tabpanel">
+      <ol>
+        <li>Both PCs run ZShare on the same Wi-Fi (one PC's hotspot, or your router).</li>
+        <li>Open <b>PC to PC</b>: the other PC appears by itself. Type the 6-digit PIN shown on it.</li>
+        <li><b>Watch</b> its screen, turn on <b>Control</b> to use its mouse and keyboard (it must allow you), or drag files onto the list to send them.</li>
+        <li>Everything between the PCs is encrypted, and the PIN never travels over the network.</li>
+      </ol>
+      <img src="/img/settings.png" alt="ZShare settings" loading="lazy" width="536" height="439">
+    </div>
+  </div>
+</section>
+
+<section class="alt" id="screens">
+  <div class="wrap">
+    <div class="sec-h reveal"><span class="eyebrow">Screenshots</span><h2>Clean, modern, and smooth</h2><p>Click a picture to see it full size.</p></div>
+    <div class="gallery">
+      <figure class="reveal"><img src="/img/app.png" alt="Main window" loading="lazy"><figcaption>One window for hotspot, TV, phone and PC</figcaption></figure>
+      <figure class="reveal"><img src="/img/setup.png" alt="Installer" loading="lazy"><figcaption>The installer knows when to Install, Update or Repair</figcaption></figure>
+      <figure class="reveal"><img src="/img/settings.png" alt="Settings" loading="lazy"><figcaption>Smart port and hotspot auto-off</figcaption></figure>
+      <figure class="reveal"><img src="/img/activity.png" alt="Activity" loading="lazy"><figcaption>Activity history of what you sent and received</figcaption></figure>
+    </div>
+  </div>
+</section>
+<dialog id="zoom"><img alt=""></dialog>
+
+<section id="security">
+  <div class="wrap">
+    <div class="sec-h reveal"><span class="eyebrow">Private by design</span><h2>Your files stay in your room</h2><p>ZyeemZia's standard: it works without a network, keeps data on your devices and asks for no account.</p></div>
+    <ul class="sec-list">
+      <li class="reveal"><b>No internet, no cloud.</b> Everything travels over the Wi-Fi your PC makes; nothing is uploaded anywhere.</li>
+      <li class="reveal"><b>Encrypted PC to PC.</b> A fresh key for every session (ECDH P-256 + AES-256). The PIN is proven, never sent.</li>
+      <li class="reveal"><b>Random 6-digit PIN</b> for files, screen and clipboard, new each time ZShare starts. Ten wrong guesses lock that device out for 5 minutes.</li>
+      <li class="reveal"><b>You approve control.</b> Nobody moves your mouse until you click Allow, and the tray stops it any time.</li>
+      <li class="reveal"><b>You approve files.</b> Another PC must be accepted before it can send you anything.</li>
+      <li class="reveal"><b>Only the shared folder</b> is ever visible. Nothing else on your PC can be reached.</li>
+    </ul>
+  </div>
+</section>
+
+<section class="alt" id="download">
+  <div class="wrap">
+    <div class="sec-h reveal"><span class="eyebrow">Download</span><h2>Get ZShare 1.9.0</h2><p>Free, no ads, no account. Copyright © ZyeemZia.</p></div>
+    <div class="dl">
+      <div class="card reveal">
+        <a class="btn main" href="/download/ZShare-Setup.exe" download style="width:100%;justify-content:center">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12m0 0l-5-5m5 5l5-5M4 19h16"/></svg>
+          ZShare-Setup.exe · 0.9 MB</a>
+        <table class="spec" style="margin-top:18px">
+          <tr><td>Version</td><td>1.9.0 · 13 December 2026</td></tr>
+          <tr><td>Works on</td><td>Windows 10 and 11 (64-bit or 32-bit), .NET Framework 4 (built into Windows)</td></tr>
+          <tr><td>Hotspot</td><td>A Wi-Fi card that supports a hosted network or Mobile Hotspot</td></tr>
+          <tr><td>TV casting</td><td>An Android TV with Screen Share / Miracast, or a receiver app</td></tr>
+          <tr><td>Phones</td><td>Any phone with a camera and a browser; no app needed</td></tr>
+          <tr><td>Installs to</td><td>Your user folder (no admin needed to install). ZShare asks for permission when it opens, to run the hotspot.</td></tr>
+          <tr><td>SHA-256</td><td><code id="sha">d36288ee23eaa9836b02820e2ea21ea3b6727660c3bc5ac13ed122e0d69a1f37</code><button class="copy" data-copy="sha">Copy</button></td></tr>
+        </table>
+        <p class="tiny" style="margin-top:14px">Windows SmartScreen may say "Windows protected your PC" for new apps: click <b>More info → Run anyway</b>. To check the file, run <code>Get-FileHash ZShare-Setup.exe</code> in PowerShell and compare it with the SHA-256 above.</p>
+      </div>
+      <div class="card reveal">
+        <h3 style="margin-top:0">What's new in 1.9.0</h3>
+        <ul class="changes">
+          <li>Settings window: smart port (skips busy ports and tells you which program holds one) or a fixed port</li>
+          <li>Hotspot auto-off after 10–60 minutes with no devices</li>
+          <li>Activity history of files and clipboard</li>
+          <li>Tray: Wi-Fi QR, copy share link, activity</li>
+          <li>Smoother installer and app, with no flicker</li>
+          <li>Stronger security: 6-digit PIN, lockout, PIN never sent between PCs</li>
+        </ul>
+        <p class="tiny" style="margin-top:14px">Already have ZShare? Run the new setup: it shows <b>Update</b>, keeps your settings and closes ZShare for a moment.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="faq">
+  <div class="wrap" style="max-width:860px">
+    <div class="sec-h reveal"><span class="eyebrow">Questions</span><h2>FAQ</h2></div>
+    <details><summary>Does ZShare need the internet?</summary><p>No. ZShare makes its own Wi-Fi. TVs and phones may say "No internet": that's normal, stay connected.</p></details>
+    <details><summary>Can my PC still use its normal internet while sharing?</summary><p>Usually yes on a wired connection. If your Wi-Fi card is busy with a network, some cards can't run a hotspot at the same time; ZShare tells you and offers Windows Mobile Hotspot settings instead.</p></details>
+    <details><summary>Cast to TV doesn't find my TV</summary><p>Open the TV's Screen Share / Miracast screen first, then click Cast to TV. If casting fails while the hotspot is on, stop the hotspot and try again: many PCs support Miracast directly.</p></details>
+    <details><summary>The phone page asks for a PIN</summary><p>Use the QR code in Phone &amp; QR; it unlocks the page automatically. The PIN changes each time ZShare starts, so scan again after a restart.</p></details>
+    <details><summary>Another program uses port 8090</summary><p>That's fine: ZShare's smart port moves to the next free port and shows the right address and QR code. Open ⚙ Settings to see which program holds the port, or choose your own.</p></details>
+    <details><summary>How do I uninstall?</summary><p>Windows Settings → Apps → ZShare → Uninstall. It removes the app, shortcuts, right-click menu and start-with-Windows task.</p></details>
+    <details><summary>Is it really free?</summary><p>Yes: no ads, no paid tier and no account, like everything from <a href="https://zyeemzia.com">ZyeemZia</a>.</p></details>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="fgrid">
+      <div>
+        <a class="brand" href="/"><img src="/img/icon-192.png" alt="" width="32" height="32"><span>Z<b>Share</b></span></a>
+        <p style="max-width:34ch">Phone • TV • PC sharing over your own Wi-Fi. No internet, no account.</p>
+      </div>
+      <div><h4>ZyeemZia</h4><ul>
+        <li><a href="https://zyeemzia.com">zyeemzia.com</a></li>
+        <li><a href="https://zyeem.zyeemzia.com">Zyeem Bin Zia</a></li>
+        <li><a href="https://academy.zyeemzia.com">Academy</a></li>
+        <li><a href="https://policy.zyeemzia.com">Trust &amp; Security Center</a></li>
+      </ul></div>
+      <div><h4>Software</h4><ul>
+        <li><a href="https://zbzai.zyeemzia.com">ZBZAI™ offline AI</a></li>
+        <li><a href="https://ai.zyeemzia.com">ZyeemZia AI</a></li>
+        <li><a href="https://militarysoft.zyeemzia.com">Military Software</a></li>
+        <li><a href="https://zbzgames.zyeemzia.com">ZBZGames™</a></li>
+      </ul></div>
+      <div><h4>ZShare</h4><ul>
+        <li><a href="#download">Download</a></li>
+        <li><a href="#features">Features</a></li>
+        <li><a href="#security">Security</a></li>
+        <li><a href="#faq">FAQ</a></li>
+      </ul></div>
+    </div>
+    <div class="legal">Copyright © ZyeemZia · ZShare is free software by Zyeem Bin Zia</div>
+  </div>
+</footer>
+
+<script>
+// theme toggle (remembers your choice)
+document.getElementById('theme').onclick=function(){var h=document.documentElement;h.dataset.theme=h.dataset.theme==='light'?'dark':'light';localStorage.setItem('zs-theme',h.dataset.theme)};
+// use-case tabs
+document.querySelectorAll('.tab').forEach(function(t){t.onclick=function(){document.querySelectorAll('.tab').forEach(function(x){x.setAttribute('aria-selected',x===t)});document.querySelectorAll('.panel').forEach(function(p){p.classList.toggle('on',p.id===t.dataset.p)})}});
+// copy SHA-256
+document.querySelectorAll('.copy').forEach(function(b){b.onclick=function(){navigator.clipboard.writeText(document.getElementById(b.dataset.copy).textContent);b.textContent='Copied ✓';setTimeout(function(){b.textContent='Copy'},1500)}});
+// screenshot zoom
+var dz=document.getElementById('zoom');document.querySelectorAll('.gallery img').forEach(function(i){i.onclick=function(){dz.querySelector('img').src=i.src;dz.showModal()}});dz.onclick=function(){dz.close()};
+// reveal on scroll
+var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}})},{threshold:.12});document.querySelectorAll('.reveal').forEach(function(el){io.observe(el)});
+// visitors on a phone or Mac: explain ZShare is for Windows
+if(!/Windows/i.test(navigator.userAgent))document.getElementById('osNote').style.display='block';
+</script>
+</body>
+</html>
