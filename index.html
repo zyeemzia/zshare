@@ -10,7 +10,6 @@
 <link rel="icon" href="/favicon.ico" sizes="any">
 <link rel="icon" type="image/png" sizes="32x32" href="/img/icon-32.png">
 <link rel="apple-touch-icon" href="/img/icon-192.png">
-<link rel="manifest" href="/manifest.webmanifest">
 <meta property="og:type" content="website">
 <meta property="og:title" content="ZShare · Phone • TV • PC sharing, no internet">
 <meta property="og:description" content="One click turns your Windows PC into a private Wi-Fi. Cast to the TV, send files both ways with your phone, and see or control another PC. Free, by ZyeemZia.">
@@ -18,7 +17,7 @@
 <meta property="og:image" content="https://zshare.zyeemzia.com/img/icon-512.png">
 <meta name="twitter:card" content="summary">
 <script type="application/ld+json">
-{"@context":"https://schema.org","@type":"SoftwareApplication","name":"ZShare","operatingSystem":"Windows 10, Windows 11","applicationCategory":"UtilitiesApplication","softwareVersion":"2.0.0","fileSize":"0.9 MB","downloadUrl":"https://zshare.zyeemzia.com/download/ZShare-Setup.exe","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"author":{"@type":"Person","name":"Zyeem Bin Zia","url":"https://zyeem.zyeemzia.com"},"publisher":{"@type":"Organization","name":"ZyeemZia","url":"https://zyeemzia.com"},"image":"https://zshare.zyeemzia.com/img/icon-512.png"}
+{"@context":"https://schema.org","@type":"SoftwareApplication","name":"ZShare","operatingSystem":"Windows 10, Windows 11","applicationCategory":"UtilitiesApplication","softwareVersion":"2.0.1","fileSize":"0.9 MB","downloadUrl":"https://zshare.zyeemzia.com/download/ZShare-Setup.exe","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"author":{"@type":"Person","name":"Zyeem Bin Zia","url":"https://zyeem.zyeemzia.com"},"publisher":{"@type":"Organization","name":"ZyeemZia","url":"https://zyeemzia.com"},"image":"https://zshare.zyeemzia.com/img/icon-512.png"}
 </script>
 <style>
 :root{--bg:#070a1f;--bg2:#0d1333;--card:#121a42;--line:rgba(214,170,72,.22);--text:#eef1ff;--sub:#a3abd6;--gold:#d6aa48;--gold2:#f0cf7a;--cyan:#40dcff;--green:#22c55e;--r:20px;--shadow:0 20px 60px rgba(0,0,0,.45)}
@@ -150,8 +149,8 @@ footer ul{list-style:none;margin:0;padding:0}footer li{margin:6px 0}footer a{col
           Download for Windows</a>
         <a class="btn" href="#how">See how it works</a>
       </div>
-      <p class="tiny">Version 2.0.0 · 0.9 MB · Windows 10 / 11 · one-file setup, no admin needed to install</p>
-      <p class="os-note" id="osNote">You're on a phone or Mac: ZShare installs on a Windows PC. Your phone doesn't need an app; it just scans ZShare's QR code.</p>
+      <p class="tiny">Version 2.0.1 · 0.9 MB · Windows 10 / 11 · one-file setup, no admin needed to install</p>
+      <p class="os-note" id="osNote">📱 ZShare installs on a <b>Windows PC</b> only. Phones and TVs don't install anything: once ZShare runs on the PC, your phone just scans its QR code and opens it in the browser.</p>
       <div class="pills">
         <span class="pill">📺 Android TV</span><span class="pill">📱 Any phone</span><span class="pill">🖥 PC ↔ PC</span><span class="pill">🔒 Encrypted</span><span class="pill">🌙 Light &amp; dark</span>
       </div>
@@ -258,33 +257,32 @@ footer ul{list-style:none;margin:0;padding:0}footer li{margin:6px 0}footer a{col
 
 <section class="alt" id="download">
   <div class="wrap">
-    <div class="sec-h reveal"><span class="eyebrow">Download</span><h2>Get ZShare 2.0.0</h2><p>Free, no ads, no account. Copyright © ZyeemZia.</p></div>
+    <div class="sec-h reveal"><span class="eyebrow">Download</span><h2>Get ZShare 2.0.1</h2><p>Free, no ads, no account. Copyright © ZyeemZia.</p></div>
     <div class="dl">
       <div class="card reveal">
         <a class="btn main" href="/download/ZShare-Setup.exe" download style="width:100%;justify-content:center">
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12m0 0l-5-5m5 5l5-5M4 19h16"/></svg>
           ZShare-Setup.exe · 0.9 MB</a>
         <table class="spec" style="margin-top:18px">
-          <tr><td>Version</td><td>2.0.0 · 13 December 2026</td></tr>
+          <tr><td>Version</td><td>2.0.1 · 14 December 2026</td></tr>
           <tr><td>Works on</td><td>Windows 10 and 11 (64-bit or 32-bit), .NET Framework 4 (built into Windows)</td></tr>
           <tr><td>Hotspot</td><td>A Wi-Fi card that supports a hosted network or Mobile Hotspot</td></tr>
           <tr><td>TV casting</td><td>An Android TV with Screen Share / Miracast, or a receiver app</td></tr>
           <tr><td>Phones</td><td>Any phone with a camera and a browser; no app needed</td></tr>
           <tr><td>Installs to</td><td>Your user folder (no admin needed to install). ZShare asks for permission when it opens, to run the hotspot.</td></tr>
-          <tr><td>SHA-256</td><td><code id="sha">b0b17a5496b1841520981e7c9dc4853254e83ee6d20f490c39f5a63799064f08</code><button class="copy" data-copy="sha">Copy</button></td></tr>
+          <tr><td>SHA-256</td><td><code id="sha">346166e2e15fce2a21276ad8d0df26f9d5ea75f44bb75c066aa9f46ed7be6f4f</code><button class="copy" data-copy="sha">Copy</button></td></tr>
         </table>
         <p class="tiny" style="margin-top:14px">Windows SmartScreen may say "Windows protected your PC" for new apps: click <b>More info → Run anyway</b>. To check the file, run <code>Get-FileHash ZShare-Setup.exe</code> in PowerShell and compare it with the SHA-256 above.</p>
       </div>
       <div class="card reveal">
-        <h3 style="margin-top:0">What's new in 2.0.0</h3>
+        <h3 style="margin-top:0">What's new in 2.0.1</h3>
         <ul class="changes">
-          <li><b>Automatic updates:</b> ZShare checks this site once a day when online, downloads the new version, verifies its SHA-256 fingerprint and updates in one click</li>
-          <li>Settings: smart port (skips busy ports and names the program holding one) or a fixed port</li>
-          <li>Hotspot auto-off after 10–60 minutes with no devices</li>
-          <li>Activity history of files and clipboard</li>
-          <li>Tray: Wi-Fi QR, copy share link, activity</li>
-          <li>Flicker-free installer and app</li>
-          <li>Stronger security: 6-digit PIN, lockout, PIN never sent between PCs</li>
+          <li><b>Redesigned window:</b> rounded cards, smooth toggle switches and a live QR. Phones scan it to join the Wi-Fi, then scan again to open ZShare with the PIN built in</li>
+          <li><b>Drop files anywhere</b> on the window to share them</li>
+          <li><b>Device names</b> in the connected list (e.g. Galaxy-S21) instead of only addresses</li>
+          <li><b>Keyboard shortcuts:</b> Ctrl+Enter hotspot, Ctrl+O files, Ctrl+Q QR, Ctrl+H history, Ctrl+, settings</li>
+          <li><b>New installer:</b> step tracker, percentage, what's new, switches</li>
+          <li>Automatic updates (since 2.0): checks once a day when online, verifies the SHA-256 fingerprint</li>
         </ul>
         <p class="tiny" style="margin-top:14px">Already have ZShare? Run the new setup: it shows <b>Update</b>, keeps your settings and closes ZShare for a moment.</p>
       </div>
@@ -300,6 +298,7 @@ footer ul{list-style:none;margin:0;padding:0}footer li{margin:6px 0}footer a{col
     <details><summary>Cast to TV doesn't find my TV</summary><p>Open the TV's Screen Share / Miracast screen first, then click Cast to TV. If casting fails while the hotspot is on, stop the hotspot and try again: many PCs support Miracast directly.</p></details>
     <details><summary>The phone page asks for a PIN</summary><p>Use the QR code in Phone &amp; QR; it unlocks the page automatically. The PIN changes each time ZShare starts, so scan again after a restart.</p></details>
     <details><summary>Another program uses port 8090</summary><p>That's fine: ZShare's smart port moves to the next free port and shows the right address and QR code. Open ⚙ Settings to see which program holds the port, or choose your own.</p></details>
+    <details><summary>Is there a phone app?</summary><p>No, and none is needed. ZShare runs on a Windows PC; phones and TVs join its Wi-Fi and use it in their browser by scanning a QR code. Download it on your PC.</p></details>
     <details><summary>How do I uninstall?</summary><p>Windows Settings → Apps → ZShare → Uninstall. It removes the app, shortcuts, right-click menu and start-with-Windows task.</p></details>
     <details><summary>Is it really free?</summary><p>Yes: no ads, no paid tier and no account, like everything from <a href="https://zyeemzia.com">ZyeemZia</a>.</p></details>
   </div>
