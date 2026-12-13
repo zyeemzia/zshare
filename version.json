@@ -1,8 +1,8 @@
 {
- "version": "1.9.0",
+ "version": "2.0.0",
  "url": "https://zshare.zyeemzia.com/download/ZShare-Setup.exe",
- "sha256": "d36288ee23eaa9836b02820e2ea21ea3b6727660c3bc5ac13ed122e0d69a1f37",
- "size": 972288,
+ "sha256": "b0b17a5496b1841520981e7c9dc4853254e83ee6d20f490c39f5a63799064f08",
+ "size": 979968,
  "page": "https://zshare.zyeemzia.com/#download",
  "copyright": "Copyright (c) ZyeemZia"
 }
