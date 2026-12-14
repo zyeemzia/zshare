@@ -17,7 +17,7 @@
 <meta property="og:image" content="https://zshare.zyeemzia.com/img/icon-512.png">
 <meta name="twitter:card" content="summary">
 <script type="application/ld+json">
-{"@context":"https://schema.org","@type":"SoftwareApplication","name":"ZShare","operatingSystem":"Windows 10, Windows 11","applicationCategory":"UtilitiesApplication","softwareVersion":"2.0.3","fileSize":"1 MB","downloadUrl":"https://zshare.zyeemzia.com/download/ZShare-Setup.exe","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"author":{"@type":"Person","name":"Zyeem Bin Zia","url":"https://zyeem.zyeemzia.com"},"publisher":{"@type":"Organization","name":"ZyeemZia","url":"https://zyeemzia.com"},"image":"https://zshare.zyeemzia.com/img/icon-512.png"}
+{"@context":"https://schema.org","@type":"SoftwareApplication","name":"ZShare","operatingSystem":"Windows 10, Windows 11","applicationCategory":"UtilitiesApplication","softwareVersion":"2.0.4","fileSize":"0.8 MB","downloadUrl":"https://zshare.zyeemzia.com/download/ZShare-Setup.exe","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"author":{"@type":"Person","name":"Zyeem Bin Zia","url":"https://zyeem.zyeemzia.com"},"publisher":{"@type":"Organization","name":"ZyeemZia","url":"https://zyeemzia.com"},"image":"https://zshare.zyeemzia.com/img/icon-512.png"}
 </script>
 <style>
 :root{--bg:#070a1f;--bg2:#0d1333;--card:#121a42;--line:rgba(214,170,72,.22);--text:#eef1ff;--sub:#a3abd6;--gold:#d6aa48;--gold2:#f0cf7a;--cyan:#40dcff;--green:#22c55e;--r:20px;--shadow:0 20px 60px rgba(0,0,0,.45)}
@@ -150,7 +150,7 @@ footer ul{list-style:none;margin:0;padding:0}footer li{margin:6px 0}footer a{col
           Download for Windows</a>
         <a class="btn" href="#how">See how it works</a>
       </div>
-      <p class="tiny">Version 2.0.3 · 1 MB · Windows 10 / 11 · one-file setup, no admin needed to install</p>
+      <p class="tiny">Version 2.0.4 · 0.8 MB · Windows 10 / 11 · one-file setup, no admin needed to install</p>
       <p class="os-note" id="osNote">📱 ZShare installs on a <b>Windows PC</b> only. Phones and TVs don't install anything: once ZShare runs on the PC, your phone just scans its QR code and opens it in the browser.</p>
       <div class="pills">
         <span class="pill">📺 Android TV</span><span class="pill">📱 Any phone</span><span class="pill">🖥 PC ↔ PC</span><span class="pill">🔒 Encrypted</span><span class="pill">🌙 Light &amp; dark</span>
@@ -259,31 +259,30 @@ footer ul{list-style:none;margin:0;padding:0}footer li{margin:6px 0}footer a{col
 
 <section class="alt" id="download">
   <div class="wrap">
-    <div class="sec-h reveal"><span class="eyebrow">Download</span><h2>Get ZShare 2.0.3</h2><p>Free, no ads, no account. Copyright © ZyeemZia.</p></div>
+    <div class="sec-h reveal"><span class="eyebrow">Download</span><h2>Get ZShare 2.0.4</h2><p>Free, no ads, no account. Copyright © ZyeemZia.</p></div>
     <div class="dl">
       <div class="card reveal">
         <a class="btn main" href="/download/ZShare-Setup.exe" download style="width:100%;justify-content:center">
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12m0 0l-5-5m5 5l5-5M4 19h16"/></svg>
-          ZShare-Setup.exe · 1 MB</a>
+          ZShare-Setup.exe · 0.8 MB</a>
         <table class="spec" style="margin-top:18px">
-          <tr><td>Version</td><td>2.0.3 · 14 December 2026</td></tr>
+          <tr><td>Version</td><td>2.0.4 · 14 December 2026</td></tr>
           <tr><td>Works on</td><td>Windows 10 and 11 (64-bit or 32-bit), .NET Framework 4 (built into Windows)</td></tr>
           <tr><td>Hotspot</td><td>A Wi-Fi card that supports a hosted network or Mobile Hotspot</td></tr>
           <tr><td>TV casting</td><td>An Android TV with Screen Share / Miracast, or a receiver app</td></tr>
           <tr><td>Phones</td><td>Any phone with a camera and a browser; no app needed</td></tr>
           <tr><td>Installs to</td><td>Your user folder (no admin needed to install). ZShare asks for permission when it opens, to run the hotspot.</td></tr>
-          <tr><td>SHA-256</td><td><code id="sha">ab21e4ca4d2656e953201b46fca443488d38cbe3654ef07c0d1ef92412a37ad4</code><button class="copy" data-copy="sha">Copy</button></td></tr>
+          <tr><td>SHA-256</td><td><code id="sha">b92b69810b78091ede7b19ced7dbfa4c90002ea7fdaa39db47a9d5f85ce14d5d</code><button class="copy" data-copy="sha">Copy</button></td></tr>
         </table>
         <p class="tiny" style="margin-top:14px">Windows SmartScreen may say "Windows protected your PC" for new apps: click <b>More info → Run anyway</b>. To check the file, run <code>Get-FileHash ZShare-Setup.exe</code> in PowerShell and compare it with the SHA-256 above.</p>
       </div>
       <div class="card reveal">
-        <h3 style="margin-top:0">What's new in 2.0.3</h3>
+        <h3 style="margin-top:0">What's new in 2.0.4</h3>
         <ul class="changes">
-          <li><b>Safer:</b> a wrong PIN can no longer be retried endlessly from a browser, updates must match their fingerprint and come from zshare.zyeemzia.com, and the hotspot password is now truly random</li>
-          <li><b>Send with ZShare:</b> selecting many files at once no longer drops some of them, and folders now reach your phone or TV too</li>
-          <li><b>Steadier:</b> fixes a crash when closing PC to PC during a search, a wrong PIN in the PC viewer now says so instead of retrying forever, and ZShare no longer holds up Windows shutdown</li>
-          <li><b>Smoother updates and uninstall:</b> a failed update keeps your working ZShare, and uninstall removes everything cleanly</li>
-          <li>Plus many smaller fixes: uploads with the same name, auto-off, device names, memory use and more</li>
+          <li><b>Stronger PC-to-PC encryption:</b> PCs now prove the PIN to each other without ever revealing it, so nobody on the network can guess it offline, and every transfer is checked so changed or replayed data is refused. Update ZShare on both PCs to connect them</li>
+          <li><b>Fresh light look:</b> ZShare now starts in a clean light theme with a new white logo (Dark and Auto are one click away)</li>
+          <li><b>Friendlier window:</b> device names instead of codes, clearer buttons, and tips that say what to do next</li>
+          <li>Includes everything from 2.0.3: safer updates, reliable multi-file Send, folders to phone or TV and many fixes</li>
         </ul>
         <p class="tiny" style="margin-top:14px">Already have ZShare? Run the new setup: it shows <b>Update</b>, keeps your settings and closes ZShare for a moment.</p>
       </div>
