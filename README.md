@@ -1,9 +1,7 @@
-﻿# ZShare
+# zshare.zyeemzia.com
 
-Website for **ZShare**, the free Windows app by ZyeemZia that shares your PC screen, files and clipboard with an Android TV, phones and other PCs over its own Wi-Fi, with no internet.
+ZShare by ZyeemZia: a free Windows app that shares your PC screen, files and clipboard with an Android TV, phones and other PCs over its own Wi-Fi, with no internet.
 
-Live at https://zshare.zyeemzia.com
+`index.html`, `img/`, `download/` and `version.json` are the built website and the downloads (ZShare-Setup.exe and the ZShare Android app).
 
-New release: build ZShare-Setup.exe, run `.\release.ps1 -Setup path\to\ZShare-Setup.exe`, then commit and push.
-
-Copyright (c) ZyeemZia
+The ZShare source is private. Copyright © ZyeemZia. All rights reserved.
