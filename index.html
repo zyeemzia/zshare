@@ -17,7 +17,7 @@
 <meta property="og:image" content="https://zshare.zyeemzia.com/img/icon-512.png">
 <meta name="twitter:card" content="summary">
 <script type="application/ld+json">
-{"@context":"https://schema.org","@type":"SoftwareApplication","name":"ZShare","operatingSystem":"Windows 10, Windows 11","applicationCategory":"UtilitiesApplication","softwareVersion":"2.0.14","fileSize":"0.9 MB","downloadUrl":"https://zshare.zyeemzia.com/download/ZShare-Setup.exe","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"author":{"@type":"Person","name":"Zyeem Bin Zia","url":"https://zyeem.zyeemzia.com"},"publisher":{"@type":"Organization","name":"ZyeemZia","url":"https://zyeemzia.com"},"image":"https://zshare.zyeemzia.com/img/icon-512.png"}
+{"@context":"https://schema.org","@type":"SoftwareApplication","name":"ZShare","operatingSystem":"Windows 10, Windows 11","applicationCategory":"UtilitiesApplication","softwareVersion":"2.0.15","fileSize":"0.9 MB","downloadUrl":"https://zshare.zyeemzia.com/download/ZShare-Setup.exe","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"author":{"@type":"Person","name":"Zyeem Bin Zia","url":"https://zyeem.zyeemzia.com"},"publisher":{"@type":"Organization","name":"ZyeemZia","url":"https://zyeemzia.com"},"image":"https://zshare.zyeemzia.com/img/icon-512.png"}
 </script>
 <style>
 :root{--bg:#070a1f;--bg2:#0d1333;--card:#121a42;--line:rgba(214,170,72,.22);--text:#eef1ff;--sub:#a3abd6;--gold:#d6aa48;--gold2:#f0cf7a;--cyan:#40dcff;--green:#22c55e;--r:20px;--shadow:0 20px 60px rgba(0,0,0,.45)}
@@ -173,7 +173,7 @@ section[id]{scroll-margin-top:74px}
           Download for Windows</a>
         <a class="btn" href="/download/ZShare-TV.apk" download>📱 ZShare app (Android phone &amp; TV)</a>
       </div>
-      <p class="tiny">Version 2.0.14 · 0.9 MB · Windows 7 to 11 · one-file setup · phone &amp; TV app: Android 5+, 0.1 MB</p>
+      <p class="tiny">Version 2.0.15 · 0.9 MB · Windows 7 to 11 · one-file setup · phone &amp; TV app: Android 5+, 0.1 MB</p>
       <p class="os-note" id="osNote">📱 ZShare installs on a <b>Windows PC</b> only. Phones and TVs don't need to install anything: once ZShare runs on the PC, your phone just scans its QR code and opens it in the browser. Android TVs can also use the free ZShare TV app.</p>
       <div class="pills">
         <span class="pill">📺 Android TV</span><span class="pill">📱 Any phone</span><span class="pill">🖥 PC ↔ PC</span><span class="pill">🔒 Encrypted</span><span class="pill">🌙 Light &amp; dark</span>
@@ -283,26 +283,27 @@ section[id]{scroll-margin-top:74px}
 
 <section class="alt" id="download">
   <div class="wrap">
-    <div class="sec-h reveal"><span class="eyebrow">Download</span><h2>Get ZShare 2.0.14</h2><p>Free, no ads, no account. Copyright © ZyeemZia.</p></div>
+    <div class="sec-h reveal"><span class="eyebrow">Download</span><h2>Get ZShare 2.0.15</h2><p>Free, no ads, no account. Copyright © ZyeemZia.</p></div>
     <div class="dl">
       <div class="card reveal">
         <a class="btn main" href="/download/ZShare-Setup.exe" download style="width:100%;justify-content:center">
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12m0 0l-5-5m5 5l5-5M4 19h16"/></svg>
           ZShare-Setup.exe · 0.9 MB</a>
         <table class="spec" style="margin-top:18px">
-          <tr><td>Version</td><td>2.0.14 · 14 December 2026</td></tr>
+          <tr><td>Version</td><td>2.0.15 · 14 December 2026</td></tr>
           <tr><td>Works on</td><td>Windows 10 and 11 (64-bit or 32-bit). Windows 7 SP1, 8 and 8.1 with .NET Framework 4.5 or newer. Not Windows XP or Vista: they cannot make a Wi-Fi hotspot</td></tr>
           <tr><td>Hotspot</td><td>A Wi-Fi card that supports a hosted network or Mobile Hotspot</td></tr>
           <tr><td>TV casting</td><td>An Android TV with Screen Share / Miracast, or a receiver app</td></tr>
           <tr><td>Phones</td><td>Any phone with a camera and a browser; no app needed</td></tr>
           <tr><td>Installs to</td><td>Your user folder (no admin needed to install). ZShare asks for permission when it opens, to run the hotspot.</td></tr>
-          <tr><td>SHA-256</td><td><code id="sha">fb138c2e5ab3ef877f011a89a319b00e021cf7f4e48c1e7b50d562c58713d361</code><button class="copy" data-copy="sha">Copy</button></td></tr>
+          <tr><td>SHA-256</td><td><code id="sha">874d89087d9acf19e4316e25621bcfff03c6eb5022426cb85c45545ce826a9e8</code><button class="copy" data-copy="sha">Copy</button></td></tr>
         </table>
         <p class="tiny" style="margin-top:14px">Windows SmartScreen may say "Windows protected your PC" for new apps: click <b>More info → Run anyway</b>. To check the file, run <code>Get-FileHash ZShare-Setup.exe</code> in PowerShell and compare it with the SHA-256 above.</p>
       </div>
       <div class="card reveal">
-        <h3 style="margin-top:0">What's new in 2.0.14</h3>
+        <h3 style="margin-top:0">What's new in 2.0.15</h3>
         <ul class="changes">
+          <li><b>Smoother screen, clean sound</b> (2.0.15)<b>:</b> on Windows 8, 10 and 11 the screen is now captured by the graphics card, at a steady 30 frames per second, sent only when something changes and sized to stay smooth over Wi-Fi; fixed the crackling noise in the PC sound on the ZShare app (1.3)</li>
           <li><b>Faster screen with sound, and a ZShare app for phones too</b> (2.0.14)<b>:</b> the live screen runs about 50% faster and now plays the PC&rsquo;s sound; the ZShare app (Android phones and TVs) shows the screen natively, sends and receives files and text, and adds <b>Share &rarr; ZShare</b> to any phone app to send photos and files straight to the PC; downloads are faster and videos can skip ahead instantly</li>
           <li><b>TV app connects more easily</b> (2.0.13)<b>:</b> ZShare TV 1.1 also finds older ZShare versions on the PC, tries every ZShare port when you type just the address (like 192.168.137.1), and no longer autocorrects what you type</li>
           <li><b>ZShare TV app and a much smoother live screen</b> (2.0.12)<b>:</b> the PC screen now streams continuously instead of picture by picture; the new ZShare TV app for Android TV finds the PC by itself and shows the screen full-screen; and on Android TVs with network debugging on, Cast to TV &rarr; Open on TV or Install TV app does it with one click from the PC</li>
