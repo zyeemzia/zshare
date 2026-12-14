@@ -1,12 +1,12 @@
 {
- "version": "2.0.20",
+ "version": "2.0.21",
  "url": "https://zshare.zyeemzia.com/download/ZShare-Setup.exe",
- "sha256": "f9f52b7fce565fb0b9d9fbde4be34d10adff47eae35d381ea18247303dfd4ece",
- "size": 1024512,
- "version_app": "1.8",
+ "sha256": "51e60a9cb00836c9cc0ac1969bab831bfd73da4cf2d61a6c1f3d56e12ebb200a",
+ "size": 1030144,
+ "version_app": "1.9",
  "apk": "https://zshare.zyeemzia.com/download/ZShare-TV.apk",
- "apk_sha256": "7b2c498cdfbd17b0230054fa1ba750da0f06e49db243ab3655b564aa0f062a0c",
- "notes": "Updates itself in one click",
+ "apk_sha256": "3c06ef0a0b13f26d1bfb7d4181a75781d4807e9ae24dddb3acfb007767f2f186",
+ "notes": "No Wi-Fi? Make a hotspot",
  "page": "https://zshare.zyeemzia.com/#download",
  "copyright": "Copyright © ZyeemZia"
 }
