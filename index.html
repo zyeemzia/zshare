@@ -68,6 +68,7 @@ section{padding:76px 0}section.alt{background:var(--bg2);border-block:1px solid 
 .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:18px}
 .card{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:24px;transition:transform .2s,border-color .2s}
 .card:hover{transform:translateY(-3px);border-color:var(--gold)}
+.tbtn{display:grid;place-items:center;color:var(--gold2)}.tbtn svg{grid-area:1/1;width:21px;height:21px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;transition:transform .45s cubic-bezier(.2,.8,.2,1),opacity .3s}html[data-theme=light] .tbtn .moon,html[data-theme=dark] .tbtn .sun{opacity:0;transform:rotate(-90deg) scale(.4)}.si{width:26px;height:26px;fill:none;stroke:currentColor;stroke-width:2.3;stroke-linecap:round}html[data-theme=light] .si{color:var(--gold)}
 .card .ic{width:46px;height:46px;border-radius:14px;display:grid;place-items:center;font-size:24px;color:var(--gold2);background:color-mix(in srgb,var(--gold) 16%,transparent);border:1px solid var(--line);margin-bottom:12px}
 .card h3{margin:0 0 6px;font-size:19px}.card p{margin:0;color:var(--sub);font-size:15.5px}
 .card .new{font-size:11px;letter-spacing:1.5px;text-transform:uppercase;color:#141a3a;background:var(--gold2);padding:2px 8px;border-radius:999px;margin-left:6px;vertical-align:2px}
@@ -152,7 +153,7 @@ section[id]{scroll-margin-top:74px}
       <a class="hide" href="#security">Security</a>
       <a class="hide" href="#faq">FAQ</a>
       <a class="dl-mini btn" href="#download" style="padding:8px 16px">Download</a>
-      <button class="tbtn" id="theme" aria-label="Switch light or dark theme" title="Light / dark">◐</button>
+      <button class="tbtn" id="theme" aria-label="Switch light or dark theme" title="Light / dark"><svg class="sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.5v2.2M12 19.3v2.2M2.5 12h2.2M19.3 12h2.2M5.3 5.3l1.6 1.6M17.1 17.1l1.6 1.6M5.3 18.7l1.6-1.6M17.1 6.9l1.6-1.6"/></svg><svg class="moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20.2 14.6A8.6 8.6 0 0 1 9.4 3.8a8.6 8.6 0 1 0 10.8 10.8z" fill="currentColor"/></svg></button>
     </nav>
   </div>
   <nav class="msec" aria-label="Sections">
@@ -190,7 +191,7 @@ section[id]{scroll-margin-top:74px}
   <div class="wrap">
     <div class="sec-h reveal"><span class="eyebrow">Everything in one window</span><h2>Built for the room you're in</h2><p>Phone, TV and PC on the same Wi-Fi your PC makes. Nothing goes out to the internet.</p></div>
     <div class="grid">
-      <div class="card reveal" style="--c:#22c55e"><div class="ic"><span class="em">📶</span></div><h3>One-click hotspot</h3><p>Your PC makes its own Wi-Fi with a strong password. Scan the Wi-Fi QR code to join. Works on Windows 7 to 11: ZShare picks the classic hosted network or Windows Mobile hotspot, whichever your Wi-Fi supports, and repairs a hidden adapter by itself.</p></div>
+      <div class="card reveal" style="--c:#22c55e"><div class="ic"><svg class="si" viewBox="0 0 24 24" aria-hidden="true"><path d="M2.5 9a14 14 0 0 1 19 0M5.8 12.4a9.4 9.4 0 0 1 12.4 0M9.1 15.8a4.7 4.7 0 0 1 5.8 0"/><circle cx="12" cy="19.2" r="1.6" fill="currentColor" stroke="none"/></svg></div><h3>One-click hotspot</h3><p>Your PC makes its own Wi-Fi with a strong password. Scan the Wi-Fi QR code to join. Works on Windows 7 to 11: ZShare picks the classic hosted network or Windows Mobile hotspot, whichever your Wi-Fi supports, and repairs a hidden adapter by itself.</p></div>
       <div class="card reveal" style="--c:#40dcff"><div class="ic"><span class="em">📺</span></div><h3>Connect any TV</h3><p>Vision, Walton, Samsung, LG, Sony, Xiaomi, TCL and more: a smooth live stream of the PC screen over ZShare&rsquo;s Wi-Fi in the TV&rsquo;s browser or the free ZShare TV app, opened on Android TVs with one click from the PC. Screen Mirroring (Miracast) works too.</p></div>
       <div class="card reveal" style="--c:#d6aa48"><div class="ic"><span class="em">📱</span></div><h3>Phone ↔ PC files</h3><p>Scan a QR code and your phone opens ZShare in its browser: download from the PC, upload to it, and swap clipboard text. No app to install.</p></div>
       <div class="card reveal" style="--c:#a78bfa"><div class="ic"><span class="em">🖥</span></div><h3>PC to PC screen &amp; control</h3><p>Watch another PC live, go full screen, take snapshots, and with its owner's OK use its mouse and keyboard.</p></div>
@@ -384,7 +385,7 @@ section[id]{scroll-margin-top:74px}
 
 <script>
 // theme toggle (remembers your choice)
-document.getElementById('theme').onclick=function(){var h=document.documentElement;h.dataset.theme=h.dataset.theme==='light'?'dark':'light';localStorage.setItem('zs-theme',h.dataset.theme);document.getElementById('tc').content=h.dataset.theme==='light'?'#f4f6fc':'#070a1f'};
+document.getElementById('theme').onclick=function(){var h=document.documentElement;h.dataset.theme=h.dataset.theme==='light'?'dark':'light';localStorage.setItem('zs-theme',h.dataset.theme);this.setAttribute('aria-label',h.dataset.theme==='light'?'Switch to dark theme':'Switch to light theme');document.getElementById('tc').content=h.dataset.theme==='light'?'#f4f6fc':'#070a1f'};
 // use-case tabs
 document.querySelectorAll('.tab').forEach(function(t){t.onclick=function(){document.querySelectorAll('.tab').forEach(function(x){x.setAttribute('aria-selected',x===t)});document.querySelectorAll('.panel').forEach(function(p){p.classList.toggle('on',p.id===t.dataset.p)})}});
 // copy SHA-256
