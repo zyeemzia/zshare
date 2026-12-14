@@ -17,7 +17,7 @@
 <meta property="og:image" content="https://zshare.zyeemzia.com/img/icon-512.png">
 <meta name="twitter:card" content="summary">
 <script type="application/ld+json">
-{"@context":"https://schema.org","@type":"SoftwareApplication","name":"ZShare","operatingSystem":"Windows 10, Windows 11","applicationCategory":"UtilitiesApplication","softwareVersion":"2.0.1","fileSize":"0.9 MB","downloadUrl":"https://zshare.zyeemzia.com/download/ZShare-Setup.exe","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"author":{"@type":"Person","name":"Zyeem Bin Zia","url":"https://zyeem.zyeemzia.com"},"publisher":{"@type":"Organization","name":"ZyeemZia","url":"https://zyeemzia.com"},"image":"https://zshare.zyeemzia.com/img/icon-512.png"}
+{"@context":"https://schema.org","@type":"SoftwareApplication","name":"ZShare","operatingSystem":"Windows 10, Windows 11","applicationCategory":"UtilitiesApplication","softwareVersion":"2.0.2","fileSize":"0.9 MB","downloadUrl":"https://zshare.zyeemzia.com/download/ZShare-Setup.exe","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"author":{"@type":"Person","name":"Zyeem Bin Zia","url":"https://zyeem.zyeemzia.com"},"publisher":{"@type":"Organization","name":"ZyeemZia","url":"https://zyeemzia.com"},"image":"https://zshare.zyeemzia.com/img/icon-512.png"}
 </script>
 <style>
 :root{--bg:#070a1f;--bg2:#0d1333;--card:#121a42;--line:rgba(214,170,72,.22);--text:#eef1ff;--sub:#a3abd6;--gold:#d6aa48;--gold2:#f0cf7a;--cyan:#40dcff;--green:#22c55e;--r:20px;--shadow:0 20px 60px rgba(0,0,0,.45)}
@@ -56,7 +56,7 @@ h1 .g{background:linear-gradient(90deg,var(--gold2),var(--cyan));-webkit-backgro
 .pill{font-size:13.5px;padding:6px 12px;border-radius:999px;background:var(--card);border:1px solid var(--line);color:var(--sub)}
 .shot-stack{position:relative}
 .shot-stack img{width:100%;border-radius:18px;box-shadow:var(--shadow);border:1px solid var(--line);display:block}
-.shot-stack .float{position:absolute;width:58%;right:-6%;bottom:-8%;border-radius:14px;animation:bob 6s ease-in-out infinite}
+.shot-stack .float{position:absolute;width:52%;right:-5%;bottom:-7%;border-radius:12px;box-shadow:var(--shadow);border:1px solid var(--line);animation:bob 6s ease-in-out infinite}
 @keyframes bob{50%{transform:translateY(-10px)}}
 @media(prefers-reduced-motion:reduce){.shot-stack .float{animation:none}*{scroll-behavior:auto}}
 /* sections */
@@ -82,11 +82,12 @@ section{padding:76px 0}section.alt{background:var(--bg2);border-block:1px solid 
 .panel{display:none;grid-template-columns:1fr 1fr;gap:34px;align-items:center}.panel.on{display:grid}
 @media(max-width:820px){.panel.on{grid-template-columns:1fr}}
 .panel ol{margin:0;padding-left:22px;color:var(--sub)}.panel li{margin:8px 0}.panel li b{color:var(--text)}
-.panel img{width:100%;border-radius:16px;border:1px solid var(--line);box-shadow:var(--shadow)}
+.panel img{width:100%;max-width:420px;border-radius:14px;border:1px solid var(--line);box-shadow:var(--shadow);display:block;margin-inline:auto}
 /* gallery */
 .gallery{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:18px}
-.gallery figure{margin:0;background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:12px;cursor:zoom-in}
-.gallery img{width:100%;border-radius:12px;display:block;aspect-ratio:4/3.2;object-fit:cover;object-position:top}
+.gallery figure{margin:0;background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:14px;cursor:zoom-in;transition:transform .2s,box-shadow .2s,border-color .2s}
+.gallery figure:hover{transform:translateY(-4px);box-shadow:var(--shadow);border-color:var(--gold)}
+.gallery img{width:100%;height:auto;max-height:460px;object-fit:contain;border-radius:12px;display:block}
 .gallery figcaption{font-size:14px;color:var(--sub);padding:10px 4px 2px}
 dialog{border:0;padding:0;background:transparent;max-width:94vw}dialog::backdrop{background:rgba(0,0,0,.75)}
 dialog img{max-width:94vw;max-height:88vh;border-radius:14px}
@@ -149,7 +150,7 @@ footer ul{list-style:none;margin:0;padding:0}footer li{margin:6px 0}footer a{col
           Download for Windows</a>
         <a class="btn" href="#how">See how it works</a>
       </div>
-      <p class="tiny">Version 2.0.1 · 0.9 MB · Windows 10 / 11 · one-file setup, no admin needed to install</p>
+      <p class="tiny">Version 2.0.2 · 0.9 MB · Windows 10 / 11 · one-file setup, no admin needed to install</p>
       <p class="os-note" id="osNote">📱 ZShare installs on a <b>Windows PC</b> only. Phones and TVs don't install anything: once ZShare runs on the PC, your phone just scans its QR code and opens it in the browser.</p>
       <div class="pills">
         <span class="pill">📺 Android TV</span><span class="pill">📱 Any phone</span><span class="pill">🖥 PC ↔ PC</span><span class="pill">🔒 Encrypted</span><span class="pill">🌙 Light &amp; dark</span>
@@ -157,7 +158,7 @@ footer ul{list-style:none;margin:0;padding:0}footer li{margin:6px 0}footer a{col
     </div>
     <div class="shot-stack reveal">
       <img src="/img/app.png" alt="The ZShare window: a big Start Hotspot button, Cast to TV, Mirror/Extend, PC to PC and Phone & QR buttons" width="560" height="760">
-      <img class="float" src="/img/settings.png" alt="ZShare settings with the smart port option" width="536" height="439" loading="lazy">
+      <img class="float" src="/img/settings.png" alt="ZShare settings with the smart port option" width="520" height="470" loading="lazy">
     </div>
   </div>
 </section>
@@ -175,10 +176,11 @@ footer ul{list-style:none;margin:0;padding:0}footer li{margin:6px 0}footer a{col
       <div class="card reveal" style="--c:#eab308"><div class="ic">⚙</div><h3>Smart port <span class="new">New</span></h3><p>If another program holds ZShare's port, ZShare names it and moves to a free one, then keeps that port so saved links keep working. Or pick your own port.</p></div>
       <div class="card reveal" style="--c:#22c55e"><div class="ic">⏻</div><h3>Hotspot auto-off <span class="new">New</span></h3><p>Forgot the hotspot on? ZShare turns it off after 10–60 minutes with nobody connected. Saves battery, keeps the PC private.</p></div>
       <div class="card reveal" style="--c:#40dcff"><div class="ic">⏲</div><h3>Activity history <span class="new">New</span></h3><p>See every file and clipboard sent or received, and double-click to show a received file in its folder.</p></div>
-      <div class="card reveal" style="--c:#22c55e"><div class="ic">⟳</div><h3>Updates itself <span class="new">New</span></h3><p>Once a day, when the PC is online, ZShare checks for a new version and updates in one click after verifying its fingerprint. Offline it never bothers you.</p></div>
+      <div class="card reveal" style="--c:#22c55e"><div class="ic">⟳</div><h3>Updates itself <span class="new">New</span></h3><p>When the PC is online, ZShare checks for a new version and a bar slides in to update in one click &mdash; after verifying the SHA-256 fingerprint. Offline it never bothers you.</p></div>
       <div class="card reveal" style="--c:#d6aa48"><div class="ic">🌗</div><h3>Light &amp; dark</h3><p>Follows Windows, or choose yourself. Even the icon changes with the theme.</p></div>
       <div class="card reveal" style="--c:#a78bfa"><div class="ic">🚀</div><h3>Starts with Windows</h3><p>Optional: start quietly in the tray at sign-in and turn the hotspot on by itself.</p></div>
       <div class="card reveal" style="--c:#f97316"><div class="ic">☕</div><h3>Keep awake</h3><p>While the hotspot is on, the PC won't sleep in the middle of a movie.</p></div>
+        <div class="card reveal" style="--c:#ef4444"><div class="ic">&#128274;</div><h3>Tamper-resistant <span class="new">New</span></h3><p>Shipped as a strong-name signed release with no debug symbols, and it refuses to run under a debugger &mdash; harder to tamper with or reverse engineer.</p></div>
     </div>
   </div>
 </section>
@@ -214,7 +216,7 @@ footer ul{list-style:none;margin:0;padding:0}footer li{margin:6px 0}footer a{col
         <li>Download what's in the shared folder, <b>upload</b> photos and videos to the PC, or send text to the PC clipboard.</li>
         <li>The third code shows the PC screen live on the phone.</li>
       </ol>
-      <img src="/img/activity.png" alt="ZShare activity list showing files received from a phone" loading="lazy" width="576" height="459">
+      <img src="/img/app.png" alt="ZShare main window with the live QR" loading="lazy" width="560" height="800">
     </div>
     <div class="panel" id="p-pc" role="tabpanel">
       <ol>
@@ -223,7 +225,7 @@ footer ul{list-style:none;margin:0;padding:0}footer li{margin:6px 0}footer a{col
         <li><b>Watch</b> its screen, turn on <b>Control</b> to use its mouse and keyboard (it must allow you), or drag files onto the list to send them.</li>
         <li>Everything between the PCs is encrypted, and the PIN never travels over the network.</li>
       </ol>
-      <img src="/img/settings.png" alt="ZShare settings" loading="lazy" width="536" height="439">
+      <img src="/img/settings.png" alt="ZShare settings" loading="lazy" width="520" height="470">
     </div>
   </div>
 </section>
@@ -234,8 +236,8 @@ footer ul{list-style:none;margin:0;padding:0}footer li{margin:6px 0}footer a{col
     <div class="gallery">
       <figure class="reveal"><img src="/img/app.png" alt="Main window" loading="lazy"><figcaption>One window for hotspot, TV, phone and PC</figcaption></figure>
       <figure class="reveal"><img src="/img/setup.png" alt="Installer" loading="lazy"><figcaption>The installer knows when to Install, Update or Repair</figcaption></figure>
-      <figure class="reveal"><img src="/img/settings.png" alt="Settings" loading="lazy"><figcaption>Smart port and hotspot auto-off</figcaption></figure>
-      <figure class="reveal"><img src="/img/activity.png" alt="Activity" loading="lazy"><figcaption>Activity history of what you sent and received</figcaption></figure>
+      <figure class="reveal"><img src="/img/settings.png" alt="Settings" loading="lazy"><figcaption>Smart port, hotspot auto-off and one-click updates</figcaption></figure>
+      <figure class="reveal"><img src="/img/app-light.png" alt="ZShare in light theme" loading="lazy"><figcaption>Light or dark &mdash; follows Windows or your choice</figcaption></figure>
     </div>
   </div>
 </section>
@@ -257,32 +259,30 @@ footer ul{list-style:none;margin:0;padding:0}footer li{margin:6px 0}footer a{col
 
 <section class="alt" id="download">
   <div class="wrap">
-    <div class="sec-h reveal"><span class="eyebrow">Download</span><h2>Get ZShare 2.0.1</h2><p>Free, no ads, no account. Copyright © ZyeemZia.</p></div>
+    <div class="sec-h reveal"><span class="eyebrow">Download</span><h2>Get ZShare 2.0.2</h2><p>Free, no ads, no account. Copyright © ZyeemZia.</p></div>
     <div class="dl">
       <div class="card reveal">
         <a class="btn main" href="/download/ZShare-Setup.exe" download style="width:100%;justify-content:center">
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12m0 0l-5-5m5 5l5-5M4 19h16"/></svg>
           ZShare-Setup.exe · 0.9 MB</a>
         <table class="spec" style="margin-top:18px">
-          <tr><td>Version</td><td>2.0.1 · 14 December 2026</td></tr>
+          <tr><td>Version</td><td>2.0.2 · 14 December 2026</td></tr>
           <tr><td>Works on</td><td>Windows 10 and 11 (64-bit or 32-bit), .NET Framework 4 (built into Windows)</td></tr>
           <tr><td>Hotspot</td><td>A Wi-Fi card that supports a hosted network or Mobile Hotspot</td></tr>
           <tr><td>TV casting</td><td>An Android TV with Screen Share / Miracast, or a receiver app</td></tr>
           <tr><td>Phones</td><td>Any phone with a camera and a browser; no app needed</td></tr>
           <tr><td>Installs to</td><td>Your user folder (no admin needed to install). ZShare asks for permission when it opens, to run the hotspot.</td></tr>
-          <tr><td>SHA-256</td><td><code id="sha">346166e2e15fce2a21276ad8d0df26f9d5ea75f44bb75c066aa9f46ed7be6f4f</code><button class="copy" data-copy="sha">Copy</button></td></tr>
+          <tr><td>SHA-256</td><td><code id="sha">959b14642c05e42d4f3c44bfad57e51760c3822bc7ff4981d3031dcd37c793a2</code><button class="copy" data-copy="sha">Copy</button></td></tr>
         </table>
         <p class="tiny" style="margin-top:14px">Windows SmartScreen may say "Windows protected your PC" for new apps: click <b>More info → Run anyway</b>. To check the file, run <code>Get-FileHash ZShare-Setup.exe</code> in PowerShell and compare it with the SHA-256 above.</p>
       </div>
       <div class="card reveal">
-        <h3 style="margin-top:0">What's new in 2.0.1</h3>
+        <h3 style="margin-top:0">What's new in 2.0.2</h3>
         <ul class="changes">
-          <li><b>Redesigned window:</b> rounded cards, smooth toggle switches and a live QR. Phones scan it to join the Wi-Fi, then scan again to open ZShare with the PIN built in</li>
-          <li><b>Drop files anywhere</b> on the window to share them</li>
-          <li><b>Device names</b> in the connected list (e.g. Galaxy-S21) instead of only addresses</li>
-          <li><b>Keyboard shortcuts:</b> Ctrl+Enter hotspot, Ctrl+O files, Ctrl+Q QR, Ctrl+H history, Ctrl+, settings</li>
-          <li><b>New installer:</b> step tracker, percentage, what's new, switches</li>
-          <li>Automatic updates (since 2.0): checks once a day when online, verifies the SHA-256 fingerprint</li>
+          <li><b>Update right inside ZShare:</b> when a new version is ready, a bar slides in with <b>Update now</b> &mdash; it downloads, checks the fingerprint and installs, keeping your settings. Or use <b>&#9881; Settings &rarr; Check now</b>, or the tray menu</li>
+          <li><b>Clearer, sharper screenshots</b> and cleaner window and installer borders</li>
+          <li><b>Stronger protection:</b> release build is strong-name signed and refuses to run under a debugger, so the app is harder to tamper with or reverse engineer</li>
+          <li>Carried over from 2.0: redesigned window with a live scan-to-join QR, drop files anywhere, device names, keyboard shortcuts and daily update checks</li>
         </ul>
         <p class="tiny" style="margin-top:14px">Already have ZShare? Run the new setup: it shows <b>Update</b>, keeps your settings and closes ZShare for a moment.</p>
       </div>

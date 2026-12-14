@@ -1,8 +1,8 @@
 {
- "version": "2.0.1",
+ "version": "2.0.2",
  "url": "https://zshare.zyeemzia.com/download/ZShare-Setup.exe",
- "sha256": "346166e2e15fce2a21276ad8d0df26f9d5ea75f44bb75c066aa9f46ed7be6f4f",
- "size": 990208,
+ "sha256": "959b14642c05e42d4f3c44bfad57e51760c3822bc7ff4981d3031dcd37c793a2",
+ "size": 994816,
  "page": "https://zshare.zyeemzia.com/#download",
- "copyright": "Copyright (c) ZyeemZia"
+ "copyright": "Copyright © ZyeemZia"
 }
