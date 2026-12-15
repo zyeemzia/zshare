@@ -1,12 +1,12 @@
 {
- "version": "2.0.22",
+ "version": "2.0.23",
  "url": "https://zshare.zyeemzia.com/download/ZShare-Setup.exe",
- "sha256": "625e2cbaf42ea1d32e4e7eafc9c8057b9e66442771656caf490994daf7d92299",
- "size": 1036800,
- "version_app": "2.0",
+ "sha256": "a6f2c82c00670e8ed4075f6078c2817d7205818e1cb9266fc515895854d6c96e",
+ "size": 1041408,
+ "version_app": "2.1",
  "apk": "https://zshare.zyeemzia.com/download/ZShare-TV.apk",
- "apk_sha256": "70fe9fd0f6a1e744feb5735c32cb1020190d26e761617dc94561be9b9fdaad04",
- "notes": "Send from Explorer, shared clipboard",
+ "apk_sha256": "4fa2afe8a33a894d2f0afb805e76a90352531d79ef64b5698c6ac3ee747b8a7e",
+ "notes": "Safer and more reliable",
  "page": "https://zshare.zyeemzia.com/#download",
  "copyright": "Copyright © ZyeemZia"
 }
