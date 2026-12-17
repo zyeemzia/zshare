@@ -1,12 +1,12 @@
 {
- "version": "2.0.29",
+ "version": "2.0.30",
  "url": "https://zshare.zyeemzia.com/download/ZShare-Setup.exe",
- "sha256": "5a3402d542585ef98f3104b39258c9b9b92f687890205edfba6c16dd507732f8",
- "size": 1056768,
- "version_app": "2.6",
+ "sha256": "8c9e397843e22d3d07e0a6eb79fd4fa741f3ad9c980401914d3d6ff22e6d9a3e",
+ "size": 1057280,
+ "version_app": "2.7",
  "apk": "https://zshare.zyeemzia.com/download/ZShare.apk",
- "apk_sha256": "ee523615612f2a99649bcc1fee11166519638be1f8bf1c57e62fb824b4754f17",
- "notes": "Clean update messages",
+ "apk_sha256": "fb27c6d25bfb0d5e500e942f53b22780990bda509d6d2569665a0792daab9535",
+ "notes": "TV updates with no internet",
  "page": "https://zshare.zyeemzia.com/#download",
  "copyright": "Copyright © ZyeemZia"
 }
