@@ -1,12 +1,12 @@
 {
- "version": "2.0.32",
+ "version": "2.0.33",
  "url": "https://zshare.zyeemzia.com/download/ZShare-Setup.exe",
- "sha256": "714403a63c1707216374715309d7e03a33ccfb967515f50018b54c60f3d84aa0",
- "size": 1078272,
- "version_app": "2.9",
+ "sha256": "b71a4e110383de17826d1d8a459dfdbc4f10923e3c736be7c14955a6eb6a4706",
+ "size": 1084416,
+ "version_app": "3.0",
  "apk": "https://zshare.zyeemzia.com/download/ZShare.apk",
- "apk_sha256": "30fc167bb3d2237b0b2301dd7a3b4ffce5d2f39188abeb636bd5c85f21336ca4",
- "notes": "Faster, safer, easier everywhere",
+ "apk_sha256": "a63db42105aae0e51091b6d3d9d4bfeebd04d3d0a0a89b98439b459b9f3f158e",
+ "notes": "Smoother screen, steadier transfers",
  "page": "https://zshare.zyeemzia.com/#download",
  "copyright": "Copyright © ZyeemZia"
 }
