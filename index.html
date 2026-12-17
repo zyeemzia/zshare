@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>ZShare · Share your PC screen and files with TV, phone and PC, no internet · ZyeemZia</title>
-<meta name="description" content="ZShare is a free Windows app by ZyeemZia: turn your PC into a Wi-Fi hotspot and share the screen, files and clipboard with an Android TV, phones and other PCs, with no internet, no account and end-to-end encryption between PCs.">
+<meta name="description" content="ZShare is a free app for Windows, Android and Android TV by ZyeemZia: turn your PC into a Wi-Fi hotspot and share the screen, files and clipboard with an Android TV, phones and other PCs, with no internet, no account and end-to-end encryption between PCs.">
 <meta name="theme-color" id="tc" content="#f4f6fc">
 <link rel="canonical" href="https://zshare.zyeemzia.com/">
 <link rel="icon" href="/favicon.ico" sizes="any">
@@ -17,7 +17,7 @@
 <meta property="og:image" content="https://zshare.zyeemzia.com/img/icon-512.png">
 <meta name="twitter:card" content="summary">
 <script type="application/ld+json">
-{"@context":"https://schema.org","@type":"SoftwareApplication","name":"ZShare","operatingSystem":"Windows 10, Windows 11","applicationCategory":"UtilitiesApplication","softwareVersion":"2.0.33","fileSize":"1 MB","downloadUrl":"https://zshare.zyeemzia.com/download/ZShare-Setup.exe","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"author":{"@type":"Person","name":"Zyeem Bin Zia","url":"https://zyeem.zyeemzia.com"},"publisher":{"@type":"Organization","name":"ZyeemZia","url":"https://zyeemzia.com"},"image":"https://zshare.zyeemzia.com/img/icon-512.png"}
+{"@context":"https://schema.org","@type":"SoftwareApplication","name":"ZShare","operatingSystem":"Windows 7 to 11, Android 5 and newer, Android TV","applicationCategory":"UtilitiesApplication","softwareVersion":"2.0.33","fileSize":"1 MB","downloadUrl":"https://zshare.zyeemzia.com/download/ZShare-Setup.exe","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"author":{"@type":"Person","name":"Zyeem Bin Zia","url":"https://zyeem.zyeemzia.com"},"publisher":{"@type":"Organization","name":"ZyeemZia","url":"https://zyeemzia.com"},"image":"https://zshare.zyeemzia.com/img/icon-512.png"}
 </script>
 <style>
 :root{--bg:#070a1f;--bg2:#0d1333;--card:#121a42;--line:rgba(214,170,72,.22);--text:#eef1ff;--sub:#c7cdeb;--gold:#d6aa48;--gold2:#f0cf7a;--cyan:#40dcff;--green:#22c55e;--r:20px;--shadow:0 20px 60px rgba(0,0,0,.45)}
@@ -38,7 +38,7 @@ nav.top a{color:var(--sub);padding:8px 12px;border-radius:999px;font-size:15px}n
 .dl-mini,.btn.dl-mini{background:linear-gradient(135deg,var(--gold2),var(--gold));color:#141a3a!important;font-weight:700;border-color:transparent}
 @media(max-width:820px){nav.top a.hide{display:none}}
 /* hero */
-.hero{position:relative;padding:84px 0 70px;overflow:hidden}
+.hero{position:relative;padding:44px 0 64px;overflow:hidden}
 .hero:before{content:"";position:absolute;inset:-30% -10% auto;height:120%;background:radial-gradient(600px 380px at 20% 30%,rgba(214,170,72,.22),transparent 70%),radial-gradient(520px 360px at 85% 20%,rgba(64,220,255,.16),transparent 70%);pointer-events:none}
 .hero .wrap{position:relative;display:grid;grid-template-columns:1.05fr .95fr;gap:54px;align-items:center}
 @media(max-width:920px){.hero .wrap{grid-template-columns:1fr}.shot-stack{max-width:520px;margin:auto}}
@@ -139,7 +139,19 @@ section[id]{scroll-margin-top:74px}
   .spec{font-size:14.5px}.spec td:first-child{width:34%;padding-right:8px}
   .hero .btn{width:100%;justify-content:center}
 }
-.os-note{display:none;margin-top:10px;padding:10px 14px;border-radius:12px;background:var(--card);border:1px solid var(--line);font-size:14.5px;color:var(--sub)}
+.os{width:30px;height:30px;flex:none;color:var(--gold)}
+.gets{display:grid;gap:10px;margin:26px 0 12px;max-width:560px}
+.get{display:flex;align-items:center;gap:14px;padding:12px 14px 12px 18px;border-radius:16px;border:1px solid var(--line);background:var(--card);color:var(--text);transition:transform .15s,box-shadow .15s,border-color .15s}
+.get:hover{text-decoration:none;transform:translateY(-2px);box-shadow:var(--shadow);border-color:var(--gold)}
+.gn{flex:1;min-width:0;line-height:1.35}.gn b{display:block;font-size:17px}.gn small{display:block;font-size:14px;color:var(--sub)}
+.gb{display:inline-flex;align-items:center;gap:8px;flex:none;padding:10px 16px;border-radius:12px;border:1px solid var(--line);font-weight:700;font-size:15px}.gb svg{width:18px;height:18px}
+.get.me{border-color:var(--gold)}.get.me .gb{background:linear-gradient(135deg,var(--gold2),var(--gold));color:#141a3a;border-color:transparent}
+.dl3{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-bottom:16px}
+.get3{display:flex;flex-direction:column;gap:12px}.get3 p{margin:0}.get3 p b{color:var(--text)}.get3 .btn{justify-content:center;padding:14px 16px;font-size:17px}
+.gh{display:flex;align-items:center;gap:14px}.gh h3{margin:0;line-height:1.25}.gh .os{width:38px;height:38px}.ver{color:var(--gold);font-weight:700;font-size:15.5px}
+.nodl{text-align:center;margin:0 auto 24px;max-width:760px}
+@media(max-width:920px){.dl3{grid-template-columns:1fr}}
+@media(max-width:560px){.get{padding:12px;gap:12px}.gb{padding:11px}.gb span{display:none}}
 </style>
 <script>(function(){var t=localStorage.getItem('zs-theme')||'light';document.documentElement.dataset.theme=t;document.getElementById('tc').content=t==='light'?'#f4f6fc':'#070a1f'})()</script>
 </head>
@@ -165,19 +177,17 @@ section[id]{scroll-margin-top:74px}
 <section class="hero">
   <div class="wrap">
     <div>
-      <span class="eyebrow"><span class="em">✦</span> Free for Windows &amp; Android · by ZyeemZia</span>
+      <span class="eyebrow">Free for Windows, Android &amp; TV · by ZyeemZia</span>
       <h1>Your PC, your TV, your phone.<br><span class="g">Connected. No internet.</span></h1>
       <p class="lead">ZShare turns your Windows PC into its own private Wi-Fi with one click. Cast the screen to a TV, send files both ways with your phone (or phone to phone with no PC), share your phone&rsquo;s screen, and watch or control another PC: encrypted, with no router, no cables and no account.</p>
-      <div class="cta">
-        <a class="btn main" id="dlBtn" href="/download/ZShare-Setup.exe" download>
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12m0 0l-5-5m5 5l5-5M4 19h16"/></svg>
-          Download for Windows</a>
-        <a class="btn" href="/download/ZShare.apk" download><span class="em">📱</span> Download for Android (phone &amp; TV)</a>
+      <div class="gets" id="gets" aria-label="Downloads">
+        <a class="get me" data-os="win" href="/download/ZShare-Setup.exe" download><svg class="os" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 5.5l7.5-1v7H3zM11.8 4.3L21 3v8.5h-9.2zM3 12.8h7.5v7L3 18.7zM11.8 12.8H21V21l-9.2-1.3z" fill="currentColor"/></svg><span class="gn"><b>Windows PC</b><small>Version 2.0.33 · 1 MB · Windows 7 to 11</small></span><span class="gb"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m0 0l-5-5m5 5l5-5M4 19h16"/></svg><span>Download</span></span></a>
+        <a class="get" data-os="android" href="/download/ZShare.apk" download><svg class="os" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><rect x="6.5" y="2.5" width="11" height="19" rx="2.5"/><path d="M10.5 18.5h3"/></svg><span class="gn"><b>Android phone or tablet</b><small>Version 3.0 · 0.2 MB · Android 5 or newer</small></span><span class="gb"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m0 0l-5-5m5 5l5-5M4 19h16"/></svg><span>Download</span></span></a>
+        <a class="get" data-os="tv" href="/download/ZShare.apk" download><svg class="os" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><rect x="2.5" y="4.5" width="19" height="12.5" rx="2"/><path d="M8 20.5h8"/></svg><span class="gn"><b>Android TV or Google TV</b><small>Version 3.0 · 0.2 MB · Android 5 or newer</small></span><span class="gb"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m0 0l-5-5m5 5l5-5M4 19h16"/></svg><span>Download</span></span></a>
       </div>
-      <p class="tiny">Version 2.0.33 · 1 MB · Windows 7 to 11 · one-file setup · Android app for phones &amp; Android/Google TV: Android 5+, 0.2 MB</p>
-      <p class="os-note" id="osNote"><span class="em">📱</span> One Android app does both: on a phone it opens a full home screen (send, receive, phone to phone, share your screen, clipboard, hotspot); on an Android or Google TV it opens the simple remote-friendly view. Samsung and LG TVs can't install Android apps: open the PC's address + /tv in the TV browser instead.</p>
+      <p class="tiny">Free, no account. iPhone, Samsung TV and LG TV need no download: they use ZShare in their browser. <a href="#download">Details and checksums</a></p>
       <div class="pills">
-        <span class="pill"><span class="em">📺</span> Android TV</span><span class="pill"><span class="em">📱</span> Any phone</span><span class="pill"><span class="em">🖥</span> PC ↔ PC</span><span class="pill"><span class="em">🔒</span> Encrypted</span><span class="pill"><span class="em">🌙</span> Light &amp; dark</span>
+        <span class="pill">Android TV</span><span class="pill">Any phone</span><span class="pill">PC to PC</span><span class="pill">Encrypted</span><span class="pill">Light &amp; dark</span>
       </div>
     </div>
     <div class="shot-stack reveal">
@@ -193,7 +203,7 @@ section[id]{scroll-margin-top:74px}
     <div class="grid">
       <div class="card reveal" style="--c:#22c55e"><div class="ic"><svg class="si" viewBox="0 0 24 24" aria-hidden="true"><path d="M2.5 9a14 14 0 0 1 19 0M5.8 12.4a9.4 9.4 0 0 1 12.4 0M9.1 15.8a4.7 4.7 0 0 1 5.8 0"/><circle cx="12" cy="19.2" r="1.6" fill="currentColor" stroke="none"/></svg></div><h3>One-click hotspot</h3><p>Your PC makes its own Wi-Fi with a strong password. Scan the Wi-Fi QR code to join. Works on Windows 7 to 11: ZShare picks the classic hosted network or Windows Mobile hotspot, whichever your Wi-Fi supports, and repairs a hidden adapter by itself.</p></div>
       <div class="card reveal" style="--c:#40dcff"><div class="ic"><span class="em">📺</span></div><h3>Connect any TV</h3><p>Vision, Walton, Samsung, LG, Sony, Xiaomi, TCL and more: a smooth live stream of the PC screen over ZShare&rsquo;s Wi-Fi in the TV&rsquo;s browser or the free ZShare app, opened on Android TVs with one click from the PC. Screen Mirroring (Miracast) works too.</p></div>
-      <div class="card reveal" style="--c:#d6aa48"><div class="ic"><span class="em">📱</span></div><h3>Phone ↔ PC files</h3><p>Scan a QR code and your phone opens ZShare in its browser: download from the PC, upload to it, and swap clipboard text. No app to install.</p></div>
+      <div class="card reveal" style="--c:#d6aa48"><div class="ic"><span class="em">📱</span></div><h3>Phone ↔ PC files</h3><p>Scan a QR code and your phone opens ZShare in its browser: download from the PC, upload to it, and swap clipboard text. On Android, the free ZShare app does even more.</p></div>
       <div class="card reveal" style="--c:#a78bfa"><div class="ic"><span class="em">🖥</span></div><h3>PC to PC screen &amp; control</h3><p>Watch another PC live, go full screen, take snapshots, and with its owner's OK use its mouse and keyboard.</p></div>
       <div class="card reveal" style="--c:#f97316"><div class="ic">⇄</div><h3>PC to PC transfer</h3><p>Send files and folders with live speed and time left. The other PC accepts once, or trusts you for next time. Cancelled sends leave nothing half-written.</p></div>
       <div class="card reveal" style="--c:#38bdf8"><div class="ic"><span class="em">🖱</span></div><h3>Right-click → Send with ZShare</h3><p>Send any file from Explorer, or press <b>Ctrl + Alt + Z</b> anywhere to open ZShare.</p></div>
@@ -284,25 +294,45 @@ section[id]{scroll-margin-top:74px}
 
 <section class="alt" id="download">
   <div class="wrap">
-    <div class="sec-h reveal"><span class="eyebrow">Download</span><h2>Get ZShare 2.0.33</h2><p>Free, no ads, no account. Copyright © ZyeemZia.</p></div>
+    <div class="sec-h reveal"><span class="eyebrow">Download</span><h2>Get ZShare</h2><p>Windows 2.0.33 · Android and TV 3.0 · 18 December 2026<br>Free, no ads, no account.</p></div>
+    <div class="dl3">
+      <div class="card reveal get3">
+        <div class="gh"><svg class="os" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 5.5l7.5-1v7H3zM11.8 4.3L21 3v8.5h-9.2zM3 12.8h7.5v7L3 18.7zM11.8 12.8H21V21l-9.2-1.3z" fill="currentColor"/></svg><div><h3>Windows PC</h3><span class="ver">Version 2.0.33</span></div></div>
+        <a class="btn main" href="/download/ZShare-Setup.exe" download><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m0 0l-5-5m5 5l5-5M4 19h16"/></svg> Download · 1 MB</a>
+        <p class="tiny"><b>Works on:</b> Windows 10 and 11, and Windows 7 SP1, 8 and 8.1 with .NET Framework 4.5 or newer.</p>
+        <p class="tiny"><b>Install:</b> open ZShare-Setup.exe. Already have ZShare? It updates and keeps your settings.</p>
+      </div>
+      <div class="card reveal get3">
+        <div class="gh"><svg class="os" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><rect x="6.5" y="2.5" width="11" height="19" rx="2.5"/><path d="M10.5 18.5h3"/></svg><div><h3>Android phone or tablet</h3><span class="ver">Version 3.0</span></div></div>
+        <a class="btn main" href="/download/ZShare.apk" download><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m0 0l-5-5m5 5l5-5M4 19h16"/></svg> Download · 0.2 MB</a>
+        <p class="tiny"><b>Works on:</b> Android 5 or newer.</p>
+        <p class="tiny"><b>Install:</b> open ZShare.apk and allow installing from your browser if the phone asks.</p>
+      </div>
+      <div class="card reveal get3">
+        <div class="gh"><svg class="os" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><rect x="2.5" y="4.5" width="19" height="12.5" rx="2"/><path d="M8 20.5h8"/></svg><div><h3>Android TV or Google TV</h3><span class="ver">Version 3.0</span></div></div>
+        <a class="btn main" href="/download/ZShare.apk" download><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m0 0l-5-5m5 5l5-5M4 19h16"/></svg> Download · 0.2 MB</a>
+        <p class="tiny"><b>Works on:</b> Android TV and Google TV, Android 5 or newer. The same app, with big buttons for the remote.</p>
+        <p class="tiny"><b>Install:</b> in ZShare on the PC choose Cast to TV, then Install TV app. Or open ZShare.apk from a USB drive.</p>
+      </div>
+    </div>
+    <p class="tiny nodl">iPhone, Samsung TV and LG TV: nothing to download. Join ZShare&rsquo;s Wi-Fi and open the address ZShare shows on the PC in the browser (on a TV, add /tv).</p>
     <div class="dl">
       <div class="card reveal">
-        <a class="btn main" href="/download/ZShare-Setup.exe" download style="width:100%;justify-content:center">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12m0 0l-5-5m5 5l5-5M4 19h16"/></svg>
-          ZShare-Setup.exe · 1 MB</a>
-        <table class="spec" style="margin-top:18px">
-          <tr><td>Version</td><td>2.0.33 · 18 December 2026</td></tr>
-          <tr><td>Works on</td><td>Windows 10 and 11 (64-bit or 32-bit). Windows 7 SP1, 8 and 8.1 with .NET Framework 4.5 or newer. Not Windows XP or Vista: they cannot make a Wi-Fi hotspot</td></tr>
+        <h3 style="margin-top:0">Good to know</h3>
+        <table class="spec">
+          <tr><td>Versions</td><td><a href="/download/ZShare-Setup.exe" download>Windows 2.0.33</a><br><a href="/download/ZShare.apk" download>Android and TV 3.0</a></td></tr>
+          <tr><td>Released</td><td>18 December 2026</td></tr>
           <tr><td>Hotspot</td><td>A Wi-Fi card that supports a hosted network or Mobile Hotspot</td></tr>
-          <tr><td>TV casting</td><td>An Android TV with Screen Share / Miracast, or a receiver app</td></tr>
-          <tr><td>Phones</td><td>Any phone with a camera and a browser; no app needed</td></tr>
-          <tr><td>Installs to</td><td>Your user folder (no admin needed to install). ZShare asks for permission when it opens, to run the hotspot.</td></tr>
-          <tr><td>SHA-256</td><td><code id="sha">b71a4e110383de17826d1d8a459dfdbc4f10923e3c736be7c14955a6eb6a4706</code><button class="copy" data-copy="sha">Copy</button></td></tr>
+          <tr><td>TV</td><td>The ZShare app on Android TV and Google TV, the browser on Samsung, LG and others, or Screen Mirroring (Miracast)</td></tr>
+          <tr><td>Phones</td><td>The ZShare app on Android. iPhone and any other phone: scan the QR code and use the browser</td></tr>
+          <tr><td>Windows installs to</td><td>Your user folder (no admin needed to install). ZShare asks for permission when it opens, to run the hotspot.</td></tr>
+          <tr><td>SHA-256, Windows</td><td><code id="sha">b71a4e110383de17826d1d8a459dfdbc4f10923e3c736be7c14955a6eb6a4706</code><button class="copy" data-copy="sha">Copy</button></td></tr>
+          <tr><td>SHA-256, Android and TV</td><td><code id="shaApp">a63db42105aae0e51091b6d3d9d4bfeebd04d3d0a0a89b98439b459b9f3f158e</code><button class="copy" data-copy="shaApp">Copy</button></td></tr>
         </table>
         <p class="tiny" style="margin-top:14px">Windows SmartScreen may say "Windows protected your PC" for new apps: click <b>More info → Run anyway</b>. To check the file, run <code>Get-FileHash ZShare-Setup.exe</code> in PowerShell and compare it with the SHA-256 above.</p>
       </div>
       <div class="card reveal">
-        <h3 style="margin-top:0">What's new in 2.0.33</h3>
+        <h3 style="margin-top:0">What's new</h3>
         <ul class="changes">
           <li><details open><summary><b>Smoother screen, steadier transfers</b><span class="v">2.0.33, app 3.0</span></summary><p>The live PC screen is smoother and needs less of the PC. When Windows can&rsquo;t start the hotspot the first way, ZShare now really switches to Windows Mobile hotspot. Files with # or % in the name open on phones and TVs, files sent to a phone carry on after a Wi-Fi drop, and switching speakers never leaves the old ones muted. In the phone app the Back button goes back inside ZShare instead of leaving it, and two phones asking at the same time are answered one after the other.</p></details></li>
           <li><details><summary><b>Faster, safer, easier everywhere</b><span class="v">2.0.32, app 2.9</span></summary><p>Phones and TVs can download a whole folder as one ZIP, and the phone app can send to all phones near you at once. Folders sent from PC to PC keep their sub-folders, and a file that can&rsquo;t be read no longer stops the rest. Automatic updates wait for running transfers and the live screen. Bangla, Arabic and Chinese file names arrive correctly, from phones too. Sharing only one window never shows the rest of the screen, even when you close that window. A page left open with an old PIN no longer locks the phone out. Samsung and LG TVs open the live screen straight from /tv. ZShare does less work while hidden, shares each picture between viewers, and lowers the picture size by itself on slow PCs. The phone app saves battery, carries on long transfers, says when a phone is full, and opens received files on Android 5 to 9.</p></details></li>
@@ -361,7 +391,7 @@ section[id]{scroll-margin-top:74px}
     <details><summary>Cast to TV doesn't find my TV</summary><p>Open the TV's Screen Share / Miracast screen first, then click Cast to TV. If casting fails while the hotspot is on, stop the hotspot and try again: many PCs support Miracast directly.</p></details>
     <details><summary>The phone page asks for a PIN</summary><p>Use the QR code in Phone &amp; QR; it unlocks the page automatically. The PIN changes each time ZShare starts, so scan again after a restart.</p></details>
     <details><summary>Another program uses port 8090</summary><p>That's fine: ZShare's smart port moves to the next free port and shows the right address and QR code. Open <span class="em">⚙</span> Settings to see which program holds the port, or choose your own.</p></details>
-    <details><summary>Is there a phone app?</summary><p>No, and none is needed. ZShare runs on a Windows PC; phones and TVs join its Wi-Fi and use it in their browser by scanning a QR code. Download it on your PC.</p></details>
+    <details><summary>Is there a phone app?</summary><p>Yes, for Android: <a href="/download/ZShare.apk" download>download ZShare 3.0</a>. It sends and receives files, works phone to phone with no PC, shows the PC screen and shares your own. The same app runs on Android TV and Google TV. On an iPhone, scan the QR code in ZShare on the PC and use the browser.</p></details>
     <details><summary>How do I uninstall?</summary><p>Windows Settings → Apps → ZShare → Uninstall. It removes the app, shortcuts, right-click menu and start-with-Windows task.</p></details>
     <details><summary>Is it really free?</summary><p>Yes: no ads, no paid tier and no account, like everything from <a href="https://zyeemzia.com">ZyeemZia</a>.</p></details>
   </div>
@@ -388,7 +418,8 @@ section[id]{scroll-margin-top:74px}
         <li><a href="https://zbzgames.zyeemzia.com">ZBZGames™</a></li>
       </ul></div>
       <div><h4>ZShare</h4><ul>
-        <li><a href="#download">Download</a></li>
+        <li><a href="/download/ZShare-Setup.exe" download>Windows 2.0.33</a></li>
+        <li><a href="/download/ZShare.apk" download>Android and TV 3.0</a></li>
         <li><a href="#features">Features</a></li>
         <li><a href="#security">Security</a></li>
         <li><a href="#faq">FAQ</a></li>
@@ -409,8 +440,9 @@ document.querySelectorAll('.copy').forEach(function(b){b.onclick=function(){navi
 var dz=document.getElementById('zoom');document.querySelectorAll('.gallery img').forEach(function(i){i.onclick=function(){dz.querySelector('img').src=i.src;dz.showModal()}});dz.onclick=function(){dz.close()};
 // reveal on scroll
 var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}})},{threshold:.12});document.querySelectorAll('.reveal').forEach(function(el){io.observe(el)});
-// visitors on a phone or Mac: explain ZShare is for Windows
-if(!/Windows/i.test(navigator.userAgent))document.getElementById('osNote').style.display='block';
+// the download for this device comes first, in gold
+var ua=navigator.userAgent,os=/Android/i.test(ua)?(/TV|BRAVIA|AFT|Chromecast/i.test(ua)?'tv':'android'):'win',gs=document.getElementById('gets'),mine=gs.querySelector('[data-os='+os+']');
+gs.querySelectorAll('.get').forEach(function(g){g.classList.toggle('me',g===mine)});gs.insertBefore(mine,gs.firstChild);
 </script>
 <script>(function(){var R=/(?:[\u{1F000}-\u{1FAFF}\u{2600}-\u{27BF}\u{2B00}-\u{2BFF}\u{2300}-\u{23FF}\u{2190}-\u{21FF}]\uFE0F?)/gu,S={SCRIPT:1,STYLE:1,TEXTAREA:1,INPUT:1,TITLE:1,OPTION:1};
 function wrap(root){var w=document.createTreeWalker(root,NodeFilter.SHOW_TEXT,{acceptNode:function(n){var p=n.parentNode;if(!p||S[p.nodeName]||(p.classList&&p.classList.contains('em')))return 2;R.lastIndex=0;return R.test(n.nodeValue)?1:2}}),list=[],n;while(n=w.nextNode())list.push(n);
