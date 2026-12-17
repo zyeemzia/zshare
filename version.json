@@ -1,12 +1,12 @@
 {
- "version": "2.0.27",
+ "version": "2.0.28",
  "url": "https://zshare.zyeemzia.com/download/ZShare-Setup.exe",
- "sha256": "ef3316abc078c137553d4c3df5db9652c4be9bb77b11db3e18927c83867f2858",
+ "sha256": "0b264c3b1c31766dc837545239df84ed057d9416e3c26bd9b3203083e86bdfc2",
  "size": 1056768,
  "version_app": "2.5",
  "apk": "https://zshare.zyeemzia.com/download/ZShare.apk",
- "apk_sha256": "c028d134437190dd578e1ec4e084d38c6782c56400ced60d652cdea006699061",
- "notes": "Samsung and LG TVs, offline",
+ "apk_sha256": "c68e2afad8bde0854e74aa017e774e5a7f63936b5123e11a32a4e77841dd2e3e",
+ "notes": "Update button fixed",
  "page": "https://zshare.zyeemzia.com/#download",
  "copyright": "Copyright © ZyeemZia"
 }
