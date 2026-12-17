@@ -406,5 +406,6 @@ if(!/Windows/i.test(navigator.userAgent))document.getElementById('osNote').style
 function wrap(root){var w=document.createTreeWalker(root,NodeFilter.SHOW_TEXT,{acceptNode:function(n){var p=n.parentNode;if(!p||S[p.nodeName]||(p.classList&&p.classList.contains('em')))return 2;R.lastIndex=0;return R.test(n.nodeValue)?1:2}}),list=[],n;while(n=w.nextNode())list.push(n);
 list.forEach(function(t){var f=document.createDocumentFragment(),v=t.nodeValue,i=0;v.replace(R,function(m,o){if(o>i)f.appendChild(document.createTextNode(v.slice(i,o)));var e=document.createElement('span');e.className='em';e.textContent=m;f.appendChild(e);i=o+m.length});if(i<v.length)f.appendChild(document.createTextNode(v.slice(i)));t.parentNode.replaceChild(f,t)})}
 wrap(document.body);new MutationObserver(function(ms){ms.forEach(function(m){m.addedNodes.forEach(function(x){if(x.nodeType==1&&!(x.classList&&x.classList.contains('em')))wrap(x);else if(x.nodeType==3&&x.parentNode)wrap(x.parentNode)})})}).observe(document.body,{childList:true,subtree:true})})();</script>
+<script src="https://ai.zyeemzia.com/widget.js" defer></script>
 </body>
 </html>
