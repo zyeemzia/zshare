@@ -1,12 +1,12 @@
 {
- "version": "2.0.31",
+ "version": "2.0.32",
  "url": "https://zshare.zyeemzia.com/download/ZShare-Setup.exe",
- "sha256": "dbd92d11cfbd5e0945feb53e70310d5d3bcc9a918f7d376af2eb6901e2e819e4",
- "size": 1057280,
- "version_app": "2.8",
+ "sha256": "714403a63c1707216374715309d7e03a33ccfb967515f50018b54c60f3d84aa0",
+ "size": 1078272,
+ "version_app": "2.9",
  "apk": "https://zshare.zyeemzia.com/download/ZShare.apk",
- "apk_sha256": "696215c6031dd41edf286d8a166c86b9b9ba6b54411578e878c52cccf4e3acdc",
- "notes": "Steadier TV updates",
+ "apk_sha256": "30fc167bb3d2237b0b2301dd7a3b4ffce5d2f39188abeb636bd5c85f21336ca4",
+ "notes": "Faster, safer, easier everywhere",
  "page": "https://zshare.zyeemzia.com/#download",
  "copyright": "Copyright © ZyeemZia"
 }
