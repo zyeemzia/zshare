@@ -1,12 +1,12 @@
 {
- "version": "3.0.4",
+ "version": "3.0.5",
  "url": "https://zshare.zyeemzia.com/download/ZShare-Setup.exe",
- "sha256": "0c17dd9dea02245d6b321df67836e3d9c6681b128f3ec77b3d4556afee9b1327",
- "size": 1116672,
- "version_app": "3.0.4",
+ "sha256": "a6b14998bb5d72c4fd7184d28bf645ff3ea6384558b0a77debf78103c22ffc89",
+ "size": 1117696,
+ "version_app": "3.0.5",
  "apk": "https://zshare.zyeemzia.com/download/ZShare.apk",
- "apk_sha256": "f62fc5baa63da611ff06292c7897a0b80dec7d6e493f48c727d915f0a2eafe79",
- "notes": "Speed, time left and Cancel",
+ "apk_sha256": "0fdb59734e47be3ce4d959d4cd4d6c9ba5607e4c6c50f662aeda9f92cdba2635",
+ "notes": "Safer file handling",
  "page": "https://zshare.zyeemzia.com/#download",
  "copyright": "Copyright © ZyeemZia"
 }
