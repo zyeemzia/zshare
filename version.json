@@ -1,12 +1,12 @@
 {
- "version": "3.0.3",
+ "version": "3.0.4",
  "url": "https://zshare.zyeemzia.com/download/ZShare-Setup.exe",
- "sha256": "118153dd4b9269afe276996418adab7b668183a7753b7b5d57d2b93669f30c35",
- "size": 1110528,
- "version_app": "3.0.3",
+ "sha256": "0c17dd9dea02245d6b321df67836e3d9c6681b128f3ec77b3d4556afee9b1327",
+ "size": 1116672,
+ "version_app": "3.0.4",
  "apk": "https://zshare.zyeemzia.com/download/ZShare.apk",
- "apk_sha256": "c7d157dbd49ef93d3cb03a57de4066bf9ab928932cd93d0ae391da4fa58c8df2",
- "notes": "Hotspot shows ON on newer laptops",
+ "apk_sha256": "f62fc5baa63da611ff06292c7897a0b80dec7d6e493f48c727d915f0a2eafe79",
+ "notes": "Speed, time left and Cancel",
  "page": "https://zshare.zyeemzia.com/#download",
  "copyright": "Copyright © ZyeemZia"
 }
